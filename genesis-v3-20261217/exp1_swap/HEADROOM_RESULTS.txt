@@ -1,0 +1,19 @@
+HEADROOM DIAGNOSTIC  K=32  B=1500  meta-climb steps=60
+AGI: NOT ESTABLISHED  RSI: EXPERIMENTAL  LEVEL E: NOT ESTABLISHED
+
+[1] meta-eval score on dev domains (mean gain pp over 32 worlds, 2 runs):
+  P0_weak  dev= +0.000 (sd 0.000)
+  I0       dev= +10.938 (sd 4.186)
+  HAND     dev= +19.206 (sd 2.349)
+[1b] meta-eval score on PROTECTED domains 3,4:
+  P0_weak  prot= +0.000 (sd 0.000)
+  I0       prot= +57.566 (sd 2.240)
+  HAND     prot= +61.202 (sd 1.920)
+
+[2] variance-reduced hill-climb from parent I0 (select on dev, eval on protected):
+  parent I0: dev=+10.925 prot=+53.071
+  successor : dev=+6.813 prot=+55.753
+  delta dev=-4.112  delta protected=+2.683
+  successor policy: best(0.00) tweak1(0.49) eval(0.69) replace(0.00) best(0.00) | keep 2, caution 0.00
+
+HEADROOM READINESS: gradient P0<I0<HAND on dev = +9.100 pp (I0->HAND).
