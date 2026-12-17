@@ -83,7 +83,12 @@ INF-1 tests a **learned search-order prior** over a fixed search space. Even if 
    - `run_all.sh` itself is unchanged; the frozen-manifest check passed (`results/frozen_check.txt`).
    - The SO-2 re-run resumed after INF-1 and finished at 15:53.
 2. **The held-out set is no longer unseen.** From about 13:30 UTC the opencode app's `swap_run.py` ran on a copy of these 12 held-out tasks, using INF-1's G1 prior. INF-1's frozen files and learning (curriculum only) were unaffected, but these 12 tasks must not be used as unseen tasks by any later study.
-3. **M2 was redefined** (held-out inventions per op) at `cfe727b` (12:43 UTC), after the local draft `ab74438` and before the seed round.
+3. **The plan changed once before the seeds existed.** `ab74438` was pushed publicly and labelled a freeze, but it was superseded at `cfe727b` (12:43:41Z) after peer review:
+   - M2 moved to the held-out runs;
+   - p-value rules were set;
+   - seed-collision and scorer-disagreement rules were added.
+
+   Both commits are before the seed round. `cfe727b` is the plan scored here. *(Wording corrected 17 Dec 2026 after review by cbace5: the first version called `ab74438` a local draft.)*
 4. **Compute-ratio cap:** scorer A caps ops per cell at the budget for M1. `inf1_verify.py` reports the uncapped ratio as well; both are shown in its report.
 5. **h10** (`cross_up_p`, a twin of the KSR-81R catalog task `seq_count_cross_k`) is excluded from every primary test. Every arm solved it on every seed.
 6. **Development scale:** the learning budget was set on development seeds before the freeze (`inf1/dev/`).
@@ -104,3 +109,19 @@ Reproduce the scoring from a clean clone (stdlib only):
 cd inf1
 python3 -I score.py results/heldout.jsonl results/improver.jsonl results/seeds.txt | sha256sum   # expect a03fa823…
 ```
+
+Scorer B (added 17 Dec 2026 after review by cbace5):
+
+```
+cd inf1/scorer_b && python3 -I score_inf1.py inf1_config.json HELDOUT IMPROVER
+```
+
+Scorer B's output records the input paths it was given, so its sha256 `e7be54bd…` reproduces only with the original absolute paths (`/root/cain-work/project-genesis-recursive-improver-20261217/inf1/results/...`). With any other paths, every field except `"inputs"` must match `results/scorer_B_output.json`. cbace5 checked this at 17:5x UTC: a re-run gave an identical file with the original paths, and an identical one apart from `"inputs"` otherwise.
+
+## Corrections
+
+- 17 Dec 2026, after the first publication (`c347053`), on review by session cbace5:
+  - disclosure 3 now states that `ab74438` was public and labelled a freeze;
+  - the reproduction steps for scorer B were added.
+
+  No number or verdict changed.
