@@ -1,0 +1,142 @@
+{
+ "n_seeds": 20,
+ "primary_tasks": [
+  "inf_h01_winsum_range",
+  "inf_h02_max_abs_step",
+  "inf_h03_new_highs",
+  "inf_h04_longest_pos_run",
+  "inf_h05_lastmax_minus_firstmax",
+  "inf_h06_sum_window_spans",
+  "inf_h07_pos_windows",
+  "inf_h08_max_rise",
+  "inf_h09_turning_points",
+  "inf_h11_latch_time",
+  "inf_h12_latch_longest"
+ ],
+ "status": "PILOT_DEVELOPMENT_SEEDS",
+ "D1_I1_I0": {
+  "contrast": "I1-I0",
+  "estimate": 0.0864,
+  "low95": 0.0,
+  "high95": 0.2591,
+  "p_le0": 0.35336466353364665
+ },
+ "D2_I1_SHUFFLE": {
+  "contrast": "I1-SHUFFLE",
+  "estimate": 0.0,
+  "low95": 0.0,
+  "high95": 0.0,
+  "p_le0": 1.0
+ },
+ "D3_I1_COMPUTE": {
+  "contrast": "I1-COMPUTE",
+  "estimate": 0.0864,
+  "low95": 0.0,
+  "high95": 0.2591,
+  "p_le0": 0.35336466353364665
+ },
+ "E_log2ops_I1_I0": {
+  "estimate": -0.5398,
+  "low95": -1.2431,
+  "high95": -0.0356,
+  "p_ge0": 0.031296870312968704
+ },
+ "E_both_solved": {
+  "cells": 38,
+  "mean_log2ops": -2.9147
+ },
+ "ops_ratio_I1_I0": 0.9252,
+ "ops_rule_ok": true,
+ "per_arm": {
+  "I0": {
+   "solve": 0.1727,
+   "cap_rate": 0.8273
+  },
+  "I1": {
+   "solve": 0.2591,
+   "cap_rate": 0.7409
+  },
+  "SHUFFLE": {
+   "solve": 0.2591,
+   "cap_rate": 0.7409
+  },
+  "COMPUTE": {
+   "solve": 0.1727,
+   "cap_rate": 0.8273
+  }
+ },
+ "per_task": {
+  "inf_h01_winsum_range": {
+   "I0": 0.0,
+   "I1": 0.0,
+   "SHUFFLE": 0.0,
+   "COMPUTE": 0.0
+  },
+  "inf_h02_max_abs_step": {
+   "I0": 0.0,
+   "I1": 0.0,
+   "SHUFFLE": 0.0,
+   "COMPUTE": 0.0
+  },
+  "inf_h03_new_highs": {
+   "I0": 0.9,
+   "I1": 0.9,
+   "SHUFFLE": 0.9,
+   "COMPUTE": 0.9
+  },
+  "inf_h04_longest_pos_run": {
+   "I0": 0.0,
+   "I1": 0.0,
+   "SHUFFLE": 0.0,
+   "COMPUTE": 0.0
+  },
+  "inf_h05_lastmax_minus_firstmax": {
+   "I0": 0.0,
+   "I1": 0.0,
+   "SHUFFLE": 0.0,
+   "COMPUTE": 0.0
+  },
+  "inf_h06_sum_window_spans": {
+   "I0": 0.0,
+   "I1": 0.0,
+   "SHUFFLE": 0.0,
+   "COMPUTE": 0.0
+  },
+  "inf_h07_pos_windows": {
+   "I0": 0.0,
+   "I1": 0.0,
+   "SHUFFLE": 0.0,
+   "COMPUTE": 0.0
+  },
+  "inf_h08_max_rise": {
+   "I0": 0.0,
+   "I1": 0.0,
+   "SHUFFLE": 0.0,
+   "COMPUTE": 0.0
+  },
+  "inf_h09_turning_points": {
+   "I0": 0.0,
+   "I1": 0.0,
+   "SHUFFLE": 0.0,
+   "COMPUTE": 0.0
+  },
+  "inf_h10_cross_up_p": {
+   "I0": 1.0,
+   "I1": 1.0,
+   "SHUFFLE": 1.0,
+   "COMPUTE": 1.0
+  },
+  "inf_h11_latch_time": {
+   "I0": 1.0,
+   "I1": 1.0,
+   "SHUFFLE": 1.0,
+   "COMPUTE": 1.0
+  },
+  "inf_h12_latch_longest": {
+   "I0": 0.0,
+   "I1": 0.95,
+   "SHUFFLE": 0.95,
+   "COMPUTE": 0.0
+  }
+ }
+}
