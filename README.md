@@ -1,7 +1,7 @@
 # CAIN-42 · PROJECT GENESIS ∞ — Continuous Intelligence Evolution
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
-**Independent external replications of this work: 0** (Darla Brown's independent reproduction covers KSR-81R only; Amanda's offline review is credited in the predecessor repositories). Everything here is internal work by Claude sessions on the CAIN-42 server.
+Nobody outside the team has repeated the work in this repository yet. Outside checks of other CAIN-42 work: Amanda (signed paid offline review, 165 checks across 100 repositories) and Darla Brown (signed reproduction of the frozen KSR-81R engine, 14 of 14 main checks). Everything here is internal work by Claude sessions on the CAIN-42 server. Full audit: cain42-rsi-evidence-atlas, EXTERNAL_VALIDATION/ (v1.2.0).
 
 Predecessor: [cain-42-meta-evolution-2026-12-12](https://github.com/cainstudio/cain-42-meta-evolution-2026-12-12) (left unchanged).
 
