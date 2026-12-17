@@ -1,0 +1,6 @@
+f712237288a2231cd61856c38ad4ecb3100f2fd9992a50e8aeee5e49ca1d36f0  stats2.py
+d0b27f07cae0b4609e23733b83a38de89db8135400e903993ab99a72ef5b8244  score_inf1.py
+f86c7b5c6e7f7c719d5e52a0aab4a2958e077650c3d68bc90171c6fce0b97040  inf1_config_template.json
+2026-12-17T12:44:43Z
+AMENDED 2026-12-17T12:47:17Z: ops floored at 1 in E (matches A's amendment A1 note)
+eecfdeee61cb27d63a28c4f65fabf2a43e85dcac8f9d8afba486fe052a7b1853  score_inf1.py
