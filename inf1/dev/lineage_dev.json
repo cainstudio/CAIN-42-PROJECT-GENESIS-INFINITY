@@ -1,0 +1,53 @@
+{
+ "G0": {
+  "attempts": 13,
+  "inventions": 5,
+  "learn_ops": 612439,
+  "learn_seeds": [
+   600001
+  ],
+  "prior": null,
+  "prior_sha256": null
+ },
+ "G1": {
+  "attempts": 13,
+  "inventions": 5,
+  "learn_ops": 539938,
+  "learn_seeds": [
+   600002
+  ],
+  "parent": "G0",
+  "prior": {
+   "depth2": 4.0,
+   "depth3": 1.0,
+   "diff:scan:max:first_x|scan:min:first_x": 1.0,
+   "head:add:const_0:last": 1.0,
+   "head:max:first_x:last": 1.0,
+   "head:sq_diff_sum:const_0:last": 2.0,
+   "scan:cusum_p:const_0": 2.0,
+   "scan:hysteresis:const_0": 4.0,
+   "scan:max:first_x": 1.0,
+   "scan:min:first_x": 1.0,
+   "win:sum:param_k": 2.0
+  },
+  "prior_sha256": "42de357e09b7e33a675feaf6de5fd9c00f49e1ab816a3381f995091bd980491b"
+ },
+ "G2": {
+  "parent": "G1",
+  "prior": {
+   "depth2": 8.0,
+   "depth3": 2.0,
+   "diff:scan:max:first_x|scan:min:first_x": 2.0,
+   "head:add:const_0:last": 2.0,
+   "head:max:first_x:last": 2.0,
+   "head:sq_diff_sum:const_0:last": 4.0,
+   "scan:cusum_p:const_0": 4.0,
+   "scan:hysteresis:const_0": 6.0,
+   "scan:hysteresis_inv:const_1": 2.0,
+   "scan:max:first_x": 2.0,
+   "scan:min:first_x": 2.0,
+   "win:sum:param_k": 4.0
+  },
+  "prior_sha256": "106d136a9e0e8ea56d182a6a1629d6c42a8050381acdeadebd9d07e57f6321b6"
+ }
+}

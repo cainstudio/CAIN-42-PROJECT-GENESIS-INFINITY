@@ -1,0 +1,30 @@
+PASS RFC-3161 timestamp verifies
+PASS frozen hash cain/meta_v3/__init__.py
+PASS frozen hash cain/meta_v3/baseline.py
+PASS frozen hash cain/meta_v3/ops.py
+PASS frozen hash cain/meta_v3/policy.py
+PASS frozen hash cain/meta_v3/runner.py
+PASS frozen hash cain/meta_v3/newbench.py
+PASS frozen hash cain/meta_v3/ext3.py
+PASS frozen hash cain/meta_v3/inventor_v5.py
+PASS frozen hash cain/meta_v3/run_experiment.py
+PASS frozen hash CAIN42_RSI_2026-12-12/CAIN_NEW_PRIMITIVE_REGISTRY.json
+PASS frozen hash CAIN_META_EVOLUTION_BASELINE/baseline.json
+PASS salt A seeds re-derived
+PASS salt B seeds re-derived
+PASS salt A every arm has all 20 seeds
+PASS salt A zero execution errors
+PASS salt A P1 NO_V5_EVOLUTION
+PASS salt A P2 FROZEN_META_NO_UPDATES
+PASS salt A P3 COMPUTE_MATCHED_SEARCH_CONTROL
+PASS salt A P4 HUMAN_DESIGNED_META
+PASS salt A P5 generation gain
+PASS salt B every arm has all 20 seeds
+PASS salt B zero execution errors
+PASS salt B P1 NO_V5_EVOLUTION
+PASS salt B P2 FROZEN_META_NO_UPDATES
+PASS salt B P3 COMPUTE_MATCHED_SEARCH_CONTROL
+PASS salt B P4 HUMAN_DESIGNED_META
+PASS salt B P5 generation gain
+VERDICT SECOND_ORDER_MECHANISM_EVOLUTION_SUPPORTED
+OVERALL PASS

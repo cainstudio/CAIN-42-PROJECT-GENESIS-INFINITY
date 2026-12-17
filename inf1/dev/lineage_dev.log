@@ -1,0 +1,27 @@
+{"gen": "G0", "task": "seq_max_drawdown", "seed": 600001, "status": "budget", "ops": 60001, "sec": 2.42}
+{"gen": "G0", "task": "seq_prefix_range_span", "seed": 600001, "status": "solved", "ops": 11408, "sec": 0.35}
+{"gen": "G0", "task": "seq_longest_above_half_rmax", "seed": 600001, "status": "budget", "ops": 60001, "sec": 2.74}
+{"gen": "G0", "task": "alg_poly_drawdown", "seed": 600001, "status": "budget", "ops": 60001, "sec": 2.29}
+{"gen": "G0", "task": "dyn_adaptive_cusum", "seed": 600001, "status": "budget", "ops": 60003, "sec": 3.7}
+{"gen": "G0", "task": "dyn_regime_switch_count", "seed": 600001, "status": "solved", "ops": 32545, "sec": 2.36}
+{"gen": "G0", "task": "dyn_shock_persistence_max", "seed": 600001, "status": "budget", "ops": 60001, "sec": 3.23}
+{"gen": "G0", "task": "alg_clipped_rec_sum", "seed": 600001, "status": "solved", "ops": 22713, "sec": 0.92}
+{"gen": "G0", "task": "dyn_ewma_residual_abs", "seed": 600001, "status": "budget", "ops": 60005, "sec": 3.72}
+{"gen": "G0", "task": "seq_window_k_max_sum", "seed": 600001, "status": "solved", "ops": 34888, "sec": 2.43}
+{"gen": "G0", "task": "nb_dev_window_span", "seed": 600001, "status": "budget", "ops": 60001, "sec": 2.21}
+{"gen": "G0", "task": "nb_dev_regime", "seed": 600001, "status": "solved", "ops": 30871, "sec": 1.95}
+{"gen": "G0", "task": "nb_dev_window_kth", "seed": 600001, "status": "budget", "ops": 60001, "sec": 2.98}
+{"gen": "G1", "task": "seq_max_drawdown", "seed": 600002, "status": "budget", "ops": 60001, "sec": 3.72}
+{"gen": "G1", "task": "seq_prefix_range_span", "seed": 600002, "status": "solved", "ops": 2476, "sec": 0.14}
+{"gen": "G1", "task": "seq_longest_above_half_rmax", "seed": 600002, "status": "budget", "ops": 60001, "sec": 2.77}
+{"gen": "G1", "task": "alg_poly_drawdown", "seed": 600002, "status": "budget", "ops": 60001, "sec": 3.16}
+{"gen": "G1", "task": "dyn_adaptive_cusum", "seed": 600002, "status": "budget", "ops": 60001, "sec": 3.33}
+{"gen": "G1", "task": "dyn_regime_switch_count", "seed": 600002, "status": "solved", "ops": 53990, "sec": 2.36}
+{"gen": "G1", "task": "dyn_shock_persistence_max", "seed": 600002, "status": "budget", "ops": 60001, "sec": 3.44}
+{"gen": "G1", "task": "alg_clipped_rec_sum", "seed": 600002, "status": "solved", "ops": 1150, "sec": 0.02}
+{"gen": "G1", "task": "dyn_ewma_residual_abs", "seed": 600002, "status": "budget", "ops": 60001, "sec": 3.61}
+{"gen": "G1", "task": "seq_window_k_max_sum", "seed": 600002, "status": "solved", "ops": 1460, "sec": 0.05}
+{"gen": "G1", "task": "nb_dev_window_span", "seed": 600002, "status": "budget", "ops": 60002, "sec": 3.18}
+{"gen": "G1", "task": "nb_dev_regime", "seed": 600002, "status": "solved", "ops": 853, "sec": 0.04}
+{"gen": "G1", "task": "nb_dev_window_kth", "seed": 600002, "status": "budget", "ops": 60001, "sec": 5.02}
+SUMMARY {"G0": {"learn_seeds": [600001], "learn_ops": 612439, "inventions": 5, "attempts": 13, "prior_sha256": null}, "G1": {"parent": "G0", "learn_seeds": [600002], "learn_ops": 539938, "inventions": 5, "attempts": 13, "prior_sha256": "42de357e09b7e33a675feaf6de5fd9c00f49e1ab816a3381f995091bd980491b"}, "G2": {"parent": "G1", "prior_sha256": "106d136a9e0e8ea56d182a6a1629d6c42a8050381acdeadebd9d07e57f6321b6"}}

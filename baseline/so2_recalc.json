@@ -1,0 +1,516 @@
+{
+ "A": {
+  "summary": {
+   "FULL_RECURSIVE_META_V3": {
+    "final": 0.8773,
+    "gen1": 0.4364,
+    "genlast": 0.6182,
+    "fp": 0,
+    "total_ops": 65129.5,
+    "gens": 5
+   },
+   "FIRST_ORDER_STATIC_V3": {
+    "final": 0.5955,
+    "gen1": 0.2909,
+    "genlast": 0.2955,
+    "fp": 0,
+    "total_ops": 94230.7,
+    "gens": 5
+   },
+   "HUMAN_DESIGNED_META": {
+    "final": 0.45,
+    "gen1": 0.0273,
+    "genlast": 0.0273,
+    "fp": 0,
+    "total_ops": 106089.8,
+    "gens": 5
+   },
+   "FROZEN_META_NO_UPDATES": {
+    "final": 0.6591,
+    "gen1": 0.2864,
+    "genlast": 0.2909,
+    "fp": 0,
+    "total_ops": 99354.55,
+    "gens": 5
+   },
+   "NO_INHERITANCE": {
+    "final": 0.75,
+    "gen1": 0.4545,
+    "genlast": 0.4455,
+    "fp": 0,
+    "total_ops": 91817.3,
+    "gens": 5
+   },
+   "NO_FAILURE_MEMORY": {
+    "final": 0.8909,
+    "gen1": 0.4455,
+    "genlast": 0.6273,
+    "fp": 0,
+    "total_ops": 66867.65,
+    "gens": 5
+   },
+   "NO_PRIMITIVE_INVENTION": {
+    "final": 0.4273,
+    "gen1": 0.0182,
+    "genlast": 0.0318,
+    "fp": 0,
+    "total_ops": 104873.1,
+    "gens": 5
+   },
+   "NO_META_DIAGNOSIS": {
+    "final": 0.8909,
+    "gen1": 0.4455,
+    "genlast": 0.6273,
+    "fp": 0,
+    "total_ops": 66867.05,
+    "gens": 5
+   },
+   "RANDOM_META_UPDATES": {
+    "final": 0.6182,
+    "gen1": 0.2864,
+    "genlast": 0.2864,
+    "fp": 0,
+    "total_ops": 89887.5,
+    "gens": 5
+   },
+   "COMPUTE_MATCHED_SEARCH_CONTROL": {
+    "final": 0.4409,
+    "gen1": 0.0455,
+    "genlast": 0.0364,
+    "fp": 0,
+    "total_ops": 105812.1,
+    "gens": 5
+   },
+   "NO_V5_EVOLUTION": {
+    "final": 0.6455,
+    "gen1": 0.2818,
+    "genlast": 0.2909,
+    "fp": 0,
+    "total_ops": 85292.3,
+    "gens": 5
+   },
+   "V5_ALWAYS": {
+    "final": 0.8227,
+    "gen1": 0.5591,
+    "genlast": 0.5591,
+    "fp": 1,
+    "total_ops": 64645.6,
+    "gens": 5
+   }
+  },
+  "contrasts": {
+   "P1": {
+    "control": "NO_V5_EVOLUTION",
+    "mean": 0.2318,
+    "sd": 0.0859,
+    "ci95": [
+     0.1916,
+     0.272
+    ],
+    "p": 2.3355720821556043e-10,
+    "wins": 20,
+    "losses": 0,
+    "sesoi": 0.05,
+    "ops_ratio": 0.7636,
+    "holm_ok": true
+   },
+   "P2": {
+    "control": "FROZEN_META_NO_UPDATES",
+    "mean": 0.2182,
+    "sd": 0.0746,
+    "ci95": [
+     0.1833,
+     0.2531
+    ],
+    "p": 5.990440239649046e-11,
+    "wins": 20,
+    "losses": 0,
+    "sesoi": 0.05,
+    "ops_ratio": 0.6555,
+    "holm_ok": true
+   },
+   "P3": {
+    "control": "COMPUTE_MATCHED_SEARCH_CONTROL",
+    "mean": 0.4364,
+    "sd": 0.0633,
+    "ci95": [
+     0.4068,
+     0.466
+    ],
+    "p": 1.0759369176077621e-17,
+    "wins": 20,
+    "losses": 0,
+    "sesoi": 0.1,
+    "ops_ratio": 0.6155,
+    "holm_ok": true
+   },
+   "P4": {
+    "control": "HUMAN_DESIGNED_META",
+    "mean": 0.4273,
+    "sd": 0.0728,
+    "ci95": [
+     0.3932,
+     0.4614
+    ],
+    "p": 2.190709813478322e-16,
+    "wins": 20,
+    "losses": 0,
+    "sesoi": 0.1,
+    "ops_ratio": 0.6139,
+    "holm_ok": true
+   },
+   "S1": {
+    "control": "FIRST_ORDER_STATIC_V3",
+    "mean": 0.2818,
+    "sd": 0.0653,
+    "ci95": [
+     0.2513,
+     0.3124
+    ],
+    "p": 6.059143522361161e-14,
+    "wins": 20,
+    "losses": 0,
+    "sesoi": null,
+    "ops_ratio": 0.6912
+   },
+   "S2": {
+    "control": "NO_INHERITANCE",
+    "mean": 0.1273,
+    "sd": 0.1299,
+    "ci95": [
+     0.0665,
+     0.1881
+    ],
+    "p": 0.0003210824597810265,
+    "wins": 14,
+    "losses": 2,
+    "sesoi": null,
+    "ops_ratio": 0.7093
+   },
+   "S3": {
+    "control": "NO_FAILURE_MEMORY",
+    "mean": -0.0136,
+    "sd": 0.0677,
+    "ci95": [
+     -0.0453,
+     0.0181
+    ],
+    "p": 0.3792631174318301,
+    "wins": 4,
+    "losses": 7,
+    "sesoi": null,
+    "ops_ratio": 0.974
+   },
+   "S4": {
+    "control": "NO_META_DIAGNOSIS",
+    "mean": -0.0136,
+    "sd": 0.0677,
+    "ci95": [
+     -0.0453,
+     0.0181
+    ],
+    "p": 0.3792631174318301,
+    "wins": 4,
+    "losses": 7,
+    "sesoi": null,
+    "ops_ratio": 0.974
+   },
+   "S5": {
+    "control": "RANDOM_META_UPDATES",
+    "mean": 0.2591,
+    "sd": 0.0796,
+    "ci95": [
+     0.2219,
+     0.2963
+    ],
+    "p": 9.227743770138132e-12,
+    "wins": 20,
+    "losses": 0,
+    "sesoi": null,
+    "ops_ratio": 0.7246
+   },
+   "S6": {
+    "control": "V5_ALWAYS",
+    "mean": 0.0545,
+    "sd": 0.0619,
+    "ci95": [
+     0.0256,
+     0.0835
+    ],
+    "p": 0.000873192217600611,
+    "wins": 10,
+    "losses": 0,
+    "sesoi": null,
+    "ops_ratio": 1.0075
+   },
+   "P5": {
+    "mean": 0.1818,
+    "ci95": [
+     0.105,
+     0.2587
+    ],
+    "p": 8.862624665463236e-05,
+    "note": "gen5-gen1 (prereg said gen6)",
+    "holm_ok": true
+   }
+  },
+  "mismatches_vs_published": []
+ },
+ "B": {
+  "summary": {
+   "FULL_RECURSIVE_META_V3": {
+    "final": 0.8818,
+    "gen1": 0.4091,
+    "genlast": 0.6318,
+    "fp": 0,
+    "total_ops": 65221,
+    "gens": 5
+   },
+   "FIRST_ORDER_STATIC_V3": {
+    "final": 0.5955,
+    "gen1": 0.2818,
+    "genlast": 0.3136,
+    "fp": 0,
+    "total_ops": 94446.65,
+    "gens": 5
+   },
+   "HUMAN_DESIGNED_META": {
+    "final": 0.45,
+    "gen1": 0.0455,
+    "genlast": 0.0545,
+    "fp": 0,
+    "total_ops": 106679.3,
+    "gens": 5
+   },
+   "FROZEN_META_NO_UPDATES": {
+    "final": 0.65,
+    "gen1": 0.2773,
+    "genlast": 0.3136,
+    "fp": 0,
+    "total_ops": 99462,
+    "gens": 5
+   },
+   "NO_INHERITANCE": {
+    "final": 0.7227,
+    "gen1": 0.4091,
+    "genlast": 0.4136,
+    "fp": 0,
+    "total_ops": 93540.4,
+    "gens": 5
+   },
+   "NO_FAILURE_MEMORY": {
+    "final": 0.8727,
+    "gen1": 0.4,
+    "genlast": 0.6409,
+    "fp": 0,
+    "total_ops": 67994.7,
+    "gens": 5
+   },
+   "NO_PRIMITIVE_INVENTION": {
+    "final": 0.4455,
+    "gen1": 0.0318,
+    "genlast": 0.0591,
+    "fp": 0,
+    "total_ops": 105526.15,
+    "gens": 5
+   },
+   "NO_META_DIAGNOSIS": {
+    "final": 0.8727,
+    "gen1": 0.4,
+    "genlast": 0.6409,
+    "fp": 0,
+    "total_ops": 67994.7,
+    "gens": 5
+   },
+   "RANDOM_META_UPDATES": {
+    "final": 0.6273,
+    "gen1": 0.2773,
+    "genlast": 0.2864,
+    "fp": 0,
+    "total_ops": 90960.45,
+    "gens": 5
+   },
+   "COMPUTE_MATCHED_SEARCH_CONTROL": {
+    "final": 0.4455,
+    "gen1": 0.0273,
+    "genlast": 0.0455,
+    "fp": 0,
+    "total_ops": 107018.25,
+    "gens": 5
+   },
+   "NO_V5_EVOLUTION": {
+    "final": 0.65,
+    "gen1": 0.2818,
+    "genlast": 0.3182,
+    "fp": 0,
+    "total_ops": 83467.8,
+    "gens": 5
+   },
+   "V5_ALWAYS": {
+    "final": 0.8318,
+    "gen1": 0.5545,
+    "genlast": 0.5727,
+    "fp": 0,
+    "total_ops": 64606.3,
+    "gens": 5
+   }
+  },
+  "contrasts": {
+   "P1": {
+    "control": "NO_V5_EVOLUTION",
+    "mean": 0.2318,
+    "sd": 0.0806,
+    "ci95": [
+     0.1941,
+     0.2696
+    ],
+    "p": 8.020962095231652e-11,
+    "wins": 20,
+    "losses": 0,
+    "sesoi": 0.05,
+    "ops_ratio": 0.7814,
+    "holm_ok": true
+   },
+   "P2": {
+    "control": "FROZEN_META_NO_UPDATES",
+    "mean": 0.2318,
+    "sd": 0.0999,
+    "ci95": [
+     0.1851,
+     0.2786
+    ],
+    "p": 2.8935131695799967e-09,
+    "wins": 20,
+    "losses": 0,
+    "sesoi": 0.05,
+    "ops_ratio": 0.6557,
+    "holm_ok": true
+   },
+   "P3": {
+    "control": "COMPUTE_MATCHED_SEARCH_CONTROL",
+    "mean": 0.4364,
+    "sd": 0.0758,
+    "ci95": [
+     0.4009,
+     0.4718
+    ],
+    "p": 3.075755584373258e-16,
+    "wins": 20,
+    "losses": 0,
+    "sesoi": 0.1,
+    "ops_ratio": 0.6094,
+    "holm_ok": true
+   },
+   "P4": {
+    "control": "HUMAN_DESIGNED_META",
+    "mean": 0.4318,
+    "sd": 0.0773,
+    "ci95": [
+     0.3956,
+     0.468
+    ],
+    "p": 5.442691528298639e-16,
+    "wins": 20,
+    "losses": 0,
+    "sesoi": 0.1,
+    "ops_ratio": 0.6114,
+    "holm_ok": true
+   },
+   "S1": {
+    "control": "FIRST_ORDER_STATIC_V3",
+    "mean": 0.2864,
+    "sd": 0.0796,
+    "ci95": [
+     0.2491,
+     0.3236
+    ],
+    "p": 1.5787128818458504e-12,
+    "wins": 20,
+    "losses": 0,
+    "sesoi": null,
+    "ops_ratio": 0.6906
+   },
+   "S2": {
+    "control": "NO_INHERITANCE",
+    "mean": 0.1591,
+    "sd": 0.1348,
+    "ci95": [
+     0.096,
+     0.2222
+    ],
+    "p": 4.2737765548806464e-05,
+    "wins": 17,
+    "losses": 1,
+    "sesoi": null,
+    "ops_ratio": 0.6972
+   },
+   "S3": {
+    "control": "NO_FAILURE_MEMORY",
+    "mean": 0.0091,
+    "sd": 0.1017,
+    "ci95": [
+     -0.0385,
+     0.0567
+    ],
+    "p": 0.6939222139563489,
+    "wins": 6,
+    "losses": 6,
+    "sesoi": null,
+    "ops_ratio": 0.9592
+   },
+   "S4": {
+    "control": "NO_META_DIAGNOSIS",
+    "mean": 0.0091,
+    "sd": 0.1017,
+    "ci95": [
+     -0.0385,
+     0.0567
+    ],
+    "p": 0.6939222139563489,
+    "wins": 6,
+    "losses": 6,
+    "sesoi": null,
+    "ops_ratio": 0.9592
+   },
+   "S5": {
+    "control": "RANDOM_META_UPDATES",
+    "mean": 0.2545,
+    "sd": 0.1047,
+    "ci95": [
+     0.2055,
+     0.3035
+    ],
+    "p": 1.3445355417382448e-09,
+    "wins": 20,
+    "losses": 0,
+    "sesoi": null,
+    "ops_ratio": 0.717
+   },
+   "S6": {
+    "control": "V5_ALWAYS",
+    "mean": 0.05,
+    "sd": 0.0859,
+    "ci95": [
+     0.0098,
+     0.0902
+    ],
+    "p": 0.017429311797990323,
+    "wins": 11,
+    "losses": 3,
+    "sesoi": null,
+    "ops_ratio": 1.0095
+   },
+   "P5": {
+    "mean": 0.2227,
+    "ci95": [
+     0.136,
+     0.3095
+    ],
+    "p": 3.464067447767765e-05,
+    "note": "gen5-gen1 (prereg said gen6)",
+    "holm_ok": true
+   }
+  },
+  "mismatches_vs_published": []
+ }
+}

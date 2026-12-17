@@ -1,0 +1,8 @@
+19c19
+< sys.path.insert(0, "/root/cain-studio-platform")
+---
+> sys.path.insert(0, "/root/cain-work/project-genesis-recursive-improver-20261217/rerun")
+30c30
+< OUT = pathlib.Path("/root/cain-studio-platform/CAIN_META_EVOLUTION_2026-12-12")
+---
+> OUT = pathlib.Path("/root/cain-work/project-genesis-recursive-improver-20261217/rerun/out")
