@@ -1,0 +1,48 @@
+=== direct solver gain (mean over 40 worlds, B=2000, run=7) ===
+  P0    d0 mean_gain=+0.0000
+  I0    d0 mean_gain=+0.1318
+  HAND  d0 mean_gain=+0.2345
+  P0    d1 mean_gain=+0.0000
+  I0    d1 mean_gain=+0.0992
+  HAND  d1 mean_gain=+0.2069
+  P0    d2 mean_gain=+0.0000
+  I0    d2 mean_gain=+0.1137
+  HAND  d2 mean_gain=+0.2241
+  P0    d3 mean_gain=+0.0000
+  I0    d3 mean_gain=+0.4628
+  HAND  d3 mean_gain=+0.5453
+  P0    d4 mean_gain=+0.0000
+  I0    d4 mean_gain=+0.6725
+  HAND  d4 mean_gain=+0.6741
+
+=== meta: improve(HAND, Meta(P0), M) for various M (innerB=2000) ===
+  M=50 -> any(0.20) tweak1(0.30) eval(0.30) | keep 2, caution 0.00
+  M=200 -> any(0.20) eval(0.30) rank(0.33) | keep 2, caution 0.00
+  M=500 -> any(0.20) eval(0.30) rank(0.33) | keep 2, caution 0.00
+
+=== meta: improve(I0, Meta(P0), M) ===
+  M=50 -> any(0.20) tweak1(0.30) eval(0.30) | keep 2, caution 0.00
+  M=200 -> any(0.20) tweak1(0.30) eval(0.30) | keep 2, caution 0.00
+  M=500 -> any(0.20) tweak1(0.30) eval(0.30) | keep 2, caution 0.00
+
+=== episode spread: HAND improving P0 on 20 dev worlds (innerB=2000) ===
+  w0 gain=+0.0000
+  w1 gain=+0.0000
+  w2 gain=+0.0000
+  w3 gain=+0.0000
+  w4 gain=+0.0000
+  w5 gain=+0.0000
+  w6 gain=+0.0000
+  w7 gain=+0.0000
+  w8 gain=+0.0000
+  w9 gain=+0.0000
+  w10 gain=+0.0000
+  w11 gain=+0.0000
+  w12 gain=+0.0000
+  w13 gain=+0.0000
+  w14 gain=+0.0000
+  w15 gain=+0.0000
+  w16 gain=+0.0000
+  w17 gain=+0.0000
+  w18 gain=+0.0000
+  w19 gain=+0.0000
