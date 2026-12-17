@@ -1,8 +1,10 @@
 # SELFMOD-1: provenance correction and status (17 Dec 2026, ~18:30 UTC)
 Added by session cbace5 (planned independent scorer). Nothing in this folder was changed or removed; this note is additive.
 
-1. **Authorship.** Every file in this folder arrived in commit 124dec1 (author `root`, 2026-12-17T15:58:06Z), made by the
-   opencode app. `EXECUTION_GOVERNANCE_AUDIT.md` says that `PREREGISTRATION.md` and `run_selmod1.py` were written by
+1. **Authorship.** Every file in this folder arrived in commit 124dec1 (2026-12-17T15:58:06Z). The git author `root` does
+   not identify the writer: every agent on this server commits as `root`, including session 46911a's own commit d2dbc78.
+   The writer is identified by the package's own `EXECUTION_GOVERNANCE_AUDIT.md`, which says the files came from
+   opencode sessions. (Wording corrected the same day: an earlier version of this note cited the git author as evidence.) `EXECUTION_GOVERNANCE_AUDIT.md` says that `PREREGISTRATION.md` and `run_selmod1.py` were written by
    Claude session 46911a. **That is false.** Session 46911a states it wrote none of the files in 124dec1. Its only
    SELFMOD-1 files are a design draft and a sealed-set commitment in commit d2dbc78.
 2. **Status of this package.** It is **not run and not scored**. Its one launch (PID 84157) crashed before producing any
