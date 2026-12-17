@@ -13,3 +13,6 @@ The first version of A is in commit cfe727b. No result existed when this was cha
 
 ## Order of release
 A's output hash is pushed first, then B's, then both outputs are opened. A disagreement on any verdict means no gate.
+
+## Amendment A2 (scorer B only; recorded before the seed round, no data existed)
+At 12:47:17Z scorer B added a floor of 1 on ops (max(ops, 1)) to match scorer A. Without it a zero-op cell would have crashed B; no number changes. New score_inf1.py sha256 `eecfdeee61cb27d63a28c4f65fabf2a43e85dcac8f9d8afba486fe052a7b1853`. stats2.py and the config template are unchanged. Both scorers add +0.5 to the invention count only (ops unchanged) in M2.
