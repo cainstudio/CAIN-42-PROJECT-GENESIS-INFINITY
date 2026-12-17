@@ -1,0 +1,5 @@
+INF-1 scorer A output lock (session 46911a). Published BEFORE either scorer output is opened.
+scorer A code: inf1/score.py sha256 2d15f49b04ec56deb6e6550aefab83022e381edf7e734f118e81e3bacd80f538
+inputs: results/heldout.jsonl, results/improver.jsonl, results/seeds.txt (all match results/RAW_SHA256.txt; raw DONE 2026-12-17 15:06 UTC)
+command: python3 -I score.py results/heldout.jsonl results/improver.jsonl results/seeds.txt > results/scoreA.json   (exit 0, stderr empty)
+output: scoreA.json sha256 a03fa823ede13f64d19c155a0577c1bb9e8ad17400c0d78f6262687e79cb7c22 (4572 bytes)
