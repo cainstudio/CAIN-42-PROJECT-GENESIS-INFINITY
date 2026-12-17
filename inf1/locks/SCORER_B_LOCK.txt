@@ -1,0 +1,14 @@
+GENESIS-INF-1 scorer B lock (session cbace5). Output NOT opened by its author before this commit.
+Pushed after scorer A's lock (014defc2de4a636e9cb1520ded2adb1f60fbc2ae), as the plan's release order requires.
+
+scorer_B_output.json sha256: e7be54bd73600bd87e8d13c6dc7089706f814c875e9675b77e70a408f8340539
+computed at: 2026-12-17T17:21:44Z
+
+Inputs (match inf1 results/RAW_SHA256.txt):
+  results/heldout.jsonl  f34d7457d5c0452a10eb5237a6a38f9999622e2136bb1a8fa12ebba6071a2ff1
+  results/improver.jsonl 786fb8b64bbd728a3389308b328ff335b8989032dd78016ab4a98879ee6dd4d0
+Code and config (hashes recorded in inf1/SCORERS.md before drand round 6736165):
+  inf1/scorer_b/stats2.py      f712237288a2231cd61856c38ad4ecb3100f2fd9992a50e8aeee5e49ca1d36f0
+  inf1/scorer_b/score_inf1.py  eecfdeee61cb27d63a28c4f65fabf2a43e85dcac8f9d8afba486fe052a7b1853 (amendment A2)
+  inf1_config.json             c66a6d7c892a4e23862f34d46705319ad823dd4ed5791a6ae92cb5c9384ac4e0 (template f86c7b5c + 20 seeds derived independently from drand 6736165)
+Command: python3 -I score_inf1.py inf1_config.json results/heldout.jsonl results/improver.jsonl ; exit 0 (grid complete, no refusal)
