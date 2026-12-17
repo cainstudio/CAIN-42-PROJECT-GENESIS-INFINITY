@@ -1,0 +1,211 @@
+{
+ "experiments": [],
+ "history": [
+  {
+   "bytes": 2506,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./BREAK_EVEN_LEARNING_ANALYSIS.md",
+   "sha256": "299122ea96fc600953057d5f8c1d6a8ef0df0017dbee77f5a57090fb7fb2a012"
+  },
+  {
+   "bytes": 3427,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./CPP_IMPLEMENTATION_COMPARISON.md",
+   "sha256": "698348188c8b8500ed1404392079a6193c2ae674e3ca6faf52d4581bc792b63c"
+  },
+  {
+   "bytes": 3312,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./CPP_VS_REAL_SWAP_COMPARISON.md",
+   "sha256": "85c23bcc2f2129747cd190142eb61ff80ce67e970d67e70daae8be7db764d959"
+  },
+  {
+   "bytes": 3170,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./EVALUATOR_FIDELITY_PROTOCOL.md",
+   "sha256": "e64c674cce2b053c30459a372656fc8bd9fef54736f5a7213e0af6f81a8c9b29"
+  },
+  {
+   "bytes": 2406,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./FAILURE_AND_LIMITATIONS.md",
+   "sha256": "e89c55bcf4e2fef80ee88ce97307da126abd6474a5813cfc45c0d8721364c447"
+  },
+  {
+   "bytes": 5858,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./FRONTIER_REVIEW_001_EXECUTION_MAP.md",
+   "sha256": "a0eae9a67d4156e5e5861ff2975bd98d7ef9fbdc0d3eabe25145613a1989ec49"
+  },
+  {
+   "bytes": 3011,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./IMPROVER_EDITS_INVENTOR_PROTOCOL.md",
+   "sha256": "4e73b2764009c5bd703b82829ef1f3b5b71bb98b99bdec75b8452ffe0f1cedb1"
+  },
+  {
+   "bytes": 4147,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./IMPROVER_SWAP_RESULTS.md",
+   "sha256": "290ec61ebf39ba077f7e48049c3219107cb411dc78a334636b8d287edaa77c87"
+  },
+  {
+   "bytes": 4480,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./PROJECT_GENESIS_V3.md",
+   "sha256": "f32f8205d4f4139318199886a4bd8b00769c5b97b160e662d830889bbf042870"
+  },
+  {
+   "bytes": 3967,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./PROJECT_GENESIS_V3_STATUS.md",
+   "sha256": "d7b3b7383458f1c8c103a041874737222acc4b67d3c632ab7be751abbc520ff4"
+  },
+  {
+   "bytes": 2468,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./PROTECTED_NO_REGRESSION_PROTOCOL.md",
+   "sha256": "d758f9b78d53c4c69651d81ba8c2673606116614d8f435129fcfae628d95741c"
+  },
+  {
+   "bytes": 3388,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./README.md",
+   "sha256": "1d73dcf9392fccf36f1b6c14978ca2a9c5d8b3e57e1cab84bdf300580e4a1fb5"
+  },
+  {
+   "bytes": 3184,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./RECURSIVE_IMPROVEMENT_ARCHITECTURE.md",
+   "sha256": "ec2ca61588412da5d2b84cab24360a8d967ae49c2f36cdd1e757e1383d6ad5c3"
+  },
+  {
+   "bytes": 1988,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./REPRODUCE.md",
+   "sha256": "45af5c48d042c6b1e34b5b65d19d3c54bc82cdc54149806b2001a70eea1f049a"
+  },
+  {
+   "bytes": 3959,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./break_even_analysis.py",
+   "sha256": "d0554f018fc7959f824bd3aa1e6a7c20699ef9ac80ce0b9f05105cd2120dd890"
+  },
+  {
+   "bytes": 2189,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./evidence_manifest.py",
+   "sha256": "95208f45234053eebe0fc3bea750550183acb73ee9dbb85897e7c4752c35c1fa"
+  },
+  {
+   "bytes": 1455,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./exp1_swap/DIAGNOSTIC_SIGNAL.txt",
+   "sha256": "8e03a8362db03d381633b6a2f99d77d9764c50160bb3873c11321527ae803d64"
+  },
+  {
+   "bytes": 5587,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./exp1_swap/core.h",
+   "sha256": "7446013319f646bb66c4e203f8e4080b9407ed5d3cc1f4b52f7b4a59bccc5fd1"
+  },
+  {
+   "bytes": 79856,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./exp1_swap/diag",
+   "sha256": "6a955a7ffc035deefe3b97c203c68315df69ea867a192c3cec87e9fd21d420d1"
+  },
+  {
+   "bytes": 1324,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./exp1_swap/diag.cpp",
+   "sha256": "716c4b360f5a66589ddf5911a5e0d3eb89e63611e8f9572fe2ac00a04aa11890"
+  },
+  {
+   "bytes": 4059,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./exp1_swap/domains.h",
+   "sha256": "ad744f0b50960b88fb7b484de4a0e20d02c55d594225c298652739420564b2e2"
+  },
+  {
+   "bytes": 1568,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./exp1_swap/meta.h",
+   "sha256": "ce51ecd8ac1a9a7e2e5d8495a7809838f45ac2dea946dd6568cd00d3b418e22c"
+  },
+  {
+   "bytes": 3455,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./exp1_swap/sealed.h",
+   "sha256": "899028b45953c9b1b953315ff13a73a4ad3650962ea0990b651fad29c150c87a"
+  },
+  {
+   "bytes": 1223,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./exp1_swap/swap_run_W12_M200.txt",
+   "sha256": "fe5d39a88b1ee780ea4cb193dd013f0a2dd46e48197d3e1071458dba5fac35bb"
+  },
+  {
+   "bytes": 97480,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./exp1_swap/swap_test",
+   "sha256": "c7f4d78efa429755363bb2d9df0d441f48e37f1a56cb1110433804cd5cc12d00"
+  },
+  {
+   "bytes": 8983,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./exp1_swap/swap_test.cpp",
+   "sha256": "a59c9855f39f60ab246c277f8cc6f06c7cc349646268554e8b35d44eb29ccc76"
+  },
+  {
+   "bytes": 4481,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./exp1_swap_test/SWAP_PREREGISTRATION.md",
+   "sha256": "d6a3ebe7cecda86bdd124452d8ee05e5ee0b73e26c8c7fa63169aabd2b708b2d"
+  },
+  {
+   "bytes": 140,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./exp1_swap_test/seeds.txt",
+   "sha256": "ce63c2e249148eb8c617568fb4a88136f0d3355b8f8a71504eb06e801590ec54"
+  },
+  {
+   "bytes": 2409,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./exp1_swap_test/swap_run.py",
+   "sha256": "480270bd21f021d4559d8996cf927e4cba7e88f277a72498829d84e5c6df7bf2"
+  },
+  {
+   "bytes": 3080,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./exp1_swap_test/swap_score.py",
+   "sha256": "94e36ecca5ffbb39f162dcc2bd8c159be6599163c64d09d30ab03a1e36b820d2"
+  },
+  {
+   "bytes": 10632,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./foundation/FRONTIER_REVIEW_001.md",
+   "sha256": "dd537e61c1c700f08dbbaafa20e3cb295a951a99386f6ab6574d6a1dd2f3e2aa"
+  },
+  {
+   "bytes": 5585,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./foundation/GAP_ANALYSIS_AND_PRIORITIES.md",
+   "sha256": "ebbb242cf9253e61b2e5d3347a4dbf2d9d207c30951cc18782dd157be486f190"
+  },
+  {
+   "bytes": 4596,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./foundation/RSI_COMPETITOR_MATRIX.md",
+   "sha256": "cb8f01c8bc8b0467c93005d63b34c4c7dbcba207cc3fc2f8a212977f66cf3b6e"
+  },
+  {
+   "bytes": 4076,
+   "manifest_root": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+   "path": "./promotion_gate.py",
+   "sha256": "3a0c8e6e687468273a8812ca4a5083d79fb35983ff477900348a74a15af6b8e2"
+  }
+ ],
+ "latest_root_sha256": "38d2c1fdd1ebfa96ed5fcef731f3ea0d44db0d891e3eda2626de29252b7e46a6",
+ "n_files": 34
+}

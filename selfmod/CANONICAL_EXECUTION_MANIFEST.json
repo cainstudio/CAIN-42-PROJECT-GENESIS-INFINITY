@@ -1,0 +1,36 @@
+{
+  "experiment": "SELFMOD-1",
+  "status": "FROZEN",
+  "canonical_preregistration": "PREREGISTRATION.md",
+  "canonical_runner": "run_selmod1.py",
+  "frozen_artifacts": {
+    "PREREGISTRATION.md": "67b78af139391590684c6b1f023b31f07ce865e2e8c3a6fc05393f14f3ee51f7",
+    "SEALED_HELDOUT_COMMITMENT.md": "c806b272a840e3424bca1953fe5ddce62cf784fd169e7bf040dcc3d617db2637",
+    "FROZEN_RANDOMNESS.txt": "657f56a6b535c270258aa4f7968fb551d2ba772f6578e549a42d5ca8bb7bb247",
+    "seeds.txt": "d708f09306fd9e3f7a65cd4defcd825e45f9c811bf1349b02581724e9cb35dfa",
+    "arms.py": "bf168a9fa2da3ac86042e7211aeb43b227f647c485c57cfe7127ae257260829a",
+    "equivalence_check.py": "0c448c67444c7f92d580a9377398d5ce0e9a68c53b59fef6ecf01a95818cd99a",
+    "run_selmod1.py": "273751e5a4515f6b3d72ed8b292f8d2e7ae6220758662dc39b597951db6f3c4f",
+    "scorer.py": "dbb1d84a2be0099ea53e13b9dae51260650cf8a7367befd491a7903ae783d5a9",
+    "selfmod.py": "de78a73ab0cbe31eef1c19f5437531261027c79563ce0de72c0958d2ced4d4e5",
+    "strategy_lang.py": "6762a140bef73e9c50155a7b48fae03eaa561bce9c40f62ebc983b90c5091675"
+  },
+  "protected_artifacts": {
+    "sealed_heldout": "8924336760e72510dc66b1bd516de04742dd393781910ecc8a81b84a17e5f9a1",
+    "reach_labels": "d13114f7799aae135af015b5ef5677129a88ffe8146d420ef63a90332414d171"
+  },
+  "parameters": {
+    "B_search_ops_per_task": 60000,
+    "B_meta_ops_per_task": 30000,
+    "generations": 3,
+    "accept_margin_tasks": 1,
+    "dev_tasks": 13,
+    "heldout_tasks": 18,
+    "n_seeds": 20,
+    "rng_seed_scorer": 20261217
+  },
+  "arms": ["FROZEN", "SELF_MOD", "RANDOM_EDIT", "EXTRA_SEARCH", "MEMORY_ONLY", "HAND", "BEST_STATIC", "SHUFFLED"],
+  "memory_only_limitation": "INF-1 lineage prior reported None at freeze; MEMORY_ONLY is therefore order-only == G0 unless a lineage prior is supplied.",
+  "governance": "NO AUTHORIZATION -> NO EXECUTION. This manifest is the freeze record; a runner must refuse to execute if any hash mismatches.",
+  "recorded_at": "2026-12-17T15:2x:xxZ"
+}
