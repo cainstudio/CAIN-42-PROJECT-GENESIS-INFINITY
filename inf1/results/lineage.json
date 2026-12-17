@@ -1,0 +1,64 @@
+{
+ "G0": {
+  "attempts": 65,
+  "inventions": 24,
+  "learn_ops": 3137840,
+  "learn_seeds": [
+   610001,
+   610002,
+   610003,
+   610004,
+   610005
+  ],
+  "prior": null,
+  "prior_sha256": null
+ },
+ "G1": {
+  "attempts": 65,
+  "inventions": 24,
+  "learn_ops": 2496367,
+  "learn_seeds": [
+   620001,
+   620002,
+   620003,
+   620004,
+   620005
+  ],
+  "parent": "G0",
+  "prior": {
+   "depth2": 20.0,
+   "depth3": 4.0,
+   "diff:scan:max:first_x|scan:min:first_x": 4.0,
+   "head:add:const_0:last": 5.0,
+   "head:max:const_0:last": 3.0,
+   "head:max:first_x:last": 2.0,
+   "head:sq_diff_sum:const_0:last": 10.0,
+   "scan:cusum_p:const_0": 10.0,
+   "scan:hysteresis:const_0": 16.0,
+   "scan:hysteresis_inv:const_1": 4.0,
+   "scan:max:first_x": 4.0,
+   "scan:min:first_x": 4.0,
+   "win:sum:param_k": 10.0
+  },
+  "prior_sha256": "d2efc6a4af9eb7369f546e476103580694cc38119976dcfe73150ee964f84452"
+ },
+ "G2": {
+  "parent": "G1",
+  "prior": {
+   "depth2": 39.0,
+   "depth3": 9.0,
+   "diff:scan:max:first_x|scan:min:first_x": 9.0,
+   "head:add:const_0:last": 10.0,
+   "head:max:const_0:last": 7.0,
+   "head:max:first_x:last": 3.0,
+   "head:sq_diff_sum:const_0:last": 19.0,
+   "scan:cusum_p:const_0": 20.0,
+   "scan:hysteresis:const_0": 32.0,
+   "scan:hysteresis_inv:const_1": 6.0,
+   "scan:max:first_x": 9.0,
+   "scan:min:first_x": 9.0,
+   "win:sum:param_k": 20.0
+  },
+  "prior_sha256": "8b2a1eab48abcbadd197a849e1cb92d74728d1a98d879f66ae4a45878269a811"
+ }
+}

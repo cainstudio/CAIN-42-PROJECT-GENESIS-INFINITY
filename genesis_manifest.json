@@ -8,7 +8,7 @@
   },
   {
    "path": "ledger/lineage.json",
-   "sha256": "5b5b2330758ce73ec43feef8734cb8ee4dc6f713579558493e7aeb0a29d6af6e"
+   "sha256": "b01545239fa43bf8800e1e9ff25cf8bebc9fd4d0abc17881a864bba7af98c375"
   },
   {
    "path": "ledger/build_ledger.py",

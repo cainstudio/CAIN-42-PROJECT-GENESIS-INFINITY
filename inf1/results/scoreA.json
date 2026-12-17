@@ -1,0 +1,246 @@
+{
+ "n_seeds": 20,
+ "primary_tasks": [
+  "inf_h01_winsum_range",
+  "inf_h02_max_abs_step",
+  "inf_h03_new_highs",
+  "inf_h04_longest_pos_run",
+  "inf_h05_lastmax_minus_firstmax",
+  "inf_h06_sum_window_spans",
+  "inf_h07_pos_windows",
+  "inf_h08_max_rise",
+  "inf_h09_turning_points",
+  "inf_h11_latch_time",
+  "inf_h12_latch_longest"
+ ],
+ "intelligence": {
+  "I1": {
+   "contrast": "G1-G0",
+   "estimate": 0.0636,
+   "lower95": 0.0,
+   "p": 0.35336466353364665,
+   "threshold_ok": false,
+   "bound_ok": false,
+   "holm_ok": false,
+   "pass": false
+  },
+  "I2": {
+   "contrast": "G2-SHUFFLED_G2",
+   "estimate": -0.0045,
+   "lower95": -0.0182,
+   "p": 1.0,
+   "threshold_ok": false,
+   "bound_ok": false,
+   "holm_ok": false,
+   "pass": false
+  }
+ },
+ "improver": {
+  "M1": {
+   "contrast": "log2 ops G1-G0 (held-out, 11 tasks)",
+   "estimate": -0.5411,
+   "upper95": -0.0314,
+   "p": 0.031296870312968704,
+   "threshold_ok": false,
+   "bound_ok": true,
+   "holm_ok": true,
+   "pass": false
+  },
+  "M2": {
+   "contrast": "verified inventions per 100k ops G1/G0 (held-out, geometric mean of per-seed ratios, +0.5)",
+   "estimate": 1.3757,
+   "lower95_logratio": 0.2493,
+   "p": 9.999000099990002e-05,
+   "threshold_ok": false,
+   "bound_ok": true,
+   "holm_ok": true,
+   "pass": false
+  }
+ },
+ "secondary_M2_curriculum_in_distribution": {
+  "estimate": 1.2733,
+  "lower95_logratio": 0.2337
+ },
+ "secondary_M1_both_solved": {
+  "cells": 39,
+  "mean_log2_ops": -2.8705
+ },
+ "ops_ratio_G1_G0": 0.9286,
+ "ops_rule_ok": true,
+ "gate1_intelligence": false,
+ "gate2_improver": false,
+ "G1_label": "NO_IMPROVEMENT",
+ "secondary": {
+  "G2-G1": {
+   "solve": -0.0045,
+   "solve_lower95": -0.0182,
+   "log2ops": 0.0015,
+   "log2ops_upper95": 0.0041
+  },
+  "G1-RANDOM_ORDER": {
+   "solve": 0.0636,
+   "solve_lower95": 0.0,
+   "log2ops": -0.5359,
+   "log2ops_upper95": -0.0284
+  },
+  "G2-G0": {
+   "solve": 0.0591,
+   "solve_lower95": 0.0,
+   "log2ops": -0.5396,
+   "log2ops_upper95": -0.03
+  }
+ },
+ "compounding_G2_v_G1": {
+  "I3": {
+   "estimate": -0.0045,
+   "lower95": -0.0182,
+   "p": 1.0,
+   "pass": false
+  },
+  "M3": {
+   "estimate": 0.0015,
+   "upper95": 0.0041,
+   "p": 1.0,
+   "pass": false
+  },
+  "M4": {
+   "estimate": 0.9825,
+   "lower95_logratio": -0.0512,
+   "p": 1.0,
+   "pass": false
+  },
+  "label": "NOT_COMPOUNDING (plateau or regression on at least one test)"
+ },
+ "per_arm": {
+  "G0": {
+   "solve": 0.1773,
+   "cap_rate": 0.8227,
+   "cpu_s": 478.7,
+   "h10_solve": 1.0
+  },
+  "G1": {
+   "solve": 0.2409,
+   "cap_rate": 0.7591,
+   "cpu_s": 483.6,
+   "h10_solve": 1.0
+  },
+  "G2": {
+   "solve": 0.2364,
+   "cap_rate": 0.7636,
+   "cpu_s": 485.8,
+   "h10_solve": 1.0
+  },
+  "SHUFFLED_G2": {
+   "solve": 0.2409,
+   "cap_rate": 0.7591,
+   "cpu_s": 483.7,
+   "h10_solve": 1.0
+  },
+  "RANDOM_ORDER": {
+   "solve": 0.1773,
+   "cap_rate": 0.8227,
+   "cpu_s": 494.7,
+   "h10_solve": 1.0
+  }
+ },
+ "per_task": {
+  "inf_h01_winsum_range": {
+   "G0": 0.0,
+   "G1": 0.0,
+   "G2": 0.0,
+   "SHUFFLED_G2": 0.0,
+   "RANDOM_ORDER": 0.0
+  },
+  "inf_h02_max_abs_step": {
+   "G0": 0.0,
+   "G1": 0.0,
+   "G2": 0.0,
+   "SHUFFLED_G2": 0.0,
+   "RANDOM_ORDER": 0.0
+  },
+  "inf_h03_new_highs": {
+   "G0": 0.95,
+   "G1": 0.95,
+   "G2": 0.95,
+   "SHUFFLED_G2": 0.95,
+   "RANDOM_ORDER": 0.95
+  },
+  "inf_h04_longest_pos_run": {
+   "G0": 0.0,
+   "G1": 0.0,
+   "G2": 0.0,
+   "SHUFFLED_G2": 0.0,
+   "RANDOM_ORDER": 0.0
+  },
+  "inf_h05_lastmax_minus_firstmax": {
+   "G0": 0.0,
+   "G1": 0.0,
+   "G2": 0.0,
+   "SHUFFLED_G2": 0.0,
+   "RANDOM_ORDER": 0.0
+  },
+  "inf_h06_sum_window_spans": {
+   "G0": 0.0,
+   "G1": 0.0,
+   "G2": 0.0,
+   "SHUFFLED_G2": 0.0,
+   "RANDOM_ORDER": 0.0
+  },
+  "inf_h07_pos_windows": {
+   "G0": 0.0,
+   "G1": 0.0,
+   "G2": 0.0,
+   "SHUFFLED_G2": 0.0,
+   "RANDOM_ORDER": 0.0
+  },
+  "inf_h08_max_rise": {
+   "G0": 0.0,
+   "G1": 0.0,
+   "G2": 0.0,
+   "SHUFFLED_G2": 0.0,
+   "RANDOM_ORDER": 0.0
+  },
+  "inf_h09_turning_points": {
+   "G0": 0.0,
+   "G1": 0.0,
+   "G2": 0.0,
+   "SHUFFLED_G2": 0.0,
+   "RANDOM_ORDER": 0.0
+  },
+  "inf_h10_cross_up_p": {
+   "G0": 1.0,
+   "G1": 1.0,
+   "G2": 1.0,
+   "SHUFFLED_G2": 1.0,
+   "RANDOM_ORDER": 1.0
+  },
+  "inf_h11_latch_time": {
+   "G0": 1.0,
+   "G1": 1.0,
+   "G2": 1.0,
+   "SHUFFLED_G2": 1.0,
+   "RANDOM_ORDER": 0.95
+  },
+  "inf_h12_latch_longest": {
+   "G0": 0.0,
+   "G1": 0.7,
+   "G2": 0.65,
+   "SHUFFLED_G2": 0.7,
+   "RANDOM_ORDER": 0.05
+  }
+ },
+ "improver_arms_curriculum": {
+  "G0": {
+   "inventions": 49,
+   "ops": 6266705
+  },
+  "G1": {
+   "inventions": 49,
+   "ops": 4922348
+  },
+  "G2": {
+   "inventions": 49,
+   "ops": 4922172
+  }
+ }
+}

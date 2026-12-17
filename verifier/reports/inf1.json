@@ -1,0 +1,315 @@
+{
+ "checks": [
+  {
+   "section": "INTEGRITY",
+   "check": "heldout_tasks.py hash",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "frozen plan files (MANIFEST_INF1_PLAN.sha256)",
+   "status": "PASS",
+   "detail": "all match"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "raw outputs (RAW_SHA256.txt)",
+   "status": "PASS",
+   "detail": "all match"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "drand round + randomness = sha256(signature)",
+   "status": "PASS",
+   "detail": "round 6736165 at 2026-12-17T13:59:30+00:00 (BLS signature itself not checked: needs pairing crypto)"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "seed derivation from drand",
+   "status": "PASS",
+   "detail": "20 seeds; recomputed from plan formula"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "plan/scorer commits before seed round",
+   "status": "PASS",
+   "detail": "4 commits checked; after round: none"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "prior G1 hash",
+   "status": "PASS",
+   "detail": "d2efc6a4af9e"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "prior G2 hash",
+   "status": "PASS",
+   "detail": "8b2a1eab48ab"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "lineage parents G1<-G0, G2<-G1",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "P2 = P1 + G1's counts (never smaller)",
+   "status": "PASS",
+   "detail": "13 keys -> 13 keys"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "held-out grid complete (5 arms x 20 seeds x 12 tasks)",
+   "status": "PASS",
+   "detail": "1200 rows, 1200 unique cells, 12 tasks"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "no solve beyond the 60,000-op budget",
+   "status": "PASS",
+   "detail": "0 solved cells above budget"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "solved cells carry a program hash",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "improver grid complete (G0,G1,G2 x 10 seeds x 13 tasks)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "section": "SCIENCE",
+   "check": "primary set = 11 tasks without the catalog twin",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "section": "SCIENCE",
+   "check": "compute rule: held-out ops G1/G0 <= 1.5",
+   "status": "PASS",
+   "detail": "0.929"
+  },
+  {
+   "section": "RESULT",
+   "check": "I1 G1-G0",
+   "status": "INFO",
+   "detail": "estimate=0.0636, lower95=0.0000, p=0.3534, point_ok=False"
+  },
+  {
+   "section": "RESULT",
+   "check": "I2 G2-SHUFFLED_G2",
+   "status": "INFO",
+   "detail": "estimate=-0.0045, lower95=-0.0182, p=1.0000, point_ok=False"
+  },
+  {
+   "section": "RESULT",
+   "check": "M1 G1-G0 log2 ops",
+   "status": "INFO",
+   "detail": "estimate=-0.5411, upper95=-0.0317, p=0.0322, point_ok=False, both_solved_mean=-2.8705, both_solved_n=39"
+  },
+  {
+   "section": "RESULT",
+   "check": "M2 G1/G0 inventions per ops",
+   "status": "INFO",
+   "detail": "geomean_ratio=1.3757, log_lower95=0.2488, p=0.0001, point_ok=False"
+  },
+  {
+   "section": "RESULT",
+   "check": "I3 G2-G1 (secondary)",
+   "status": "INFO",
+   "detail": "estimate=-0.0045, lower95=-0.0182, p=1.0000, point_ok=False"
+  },
+  {
+   "section": "RESULT",
+   "check": "M3 G2-G1 (secondary)",
+   "status": "INFO",
+   "detail": "estimate=0.0015, upper95=0.0043, p=1.0000, point_ok=False, both_solved_mean=0.0062, both_solved_n=52"
+  },
+  {
+   "section": "RESULT",
+   "check": "M4 G2/G1 (secondary)",
+   "status": "INFO",
+   "detail": "geomean_ratio=0.9825, log_lower95=-0.0512, p=1.0000, point_ok=False"
+  },
+  {
+   "section": "RESULT",
+   "check": "G1-RANDOM_ORDER (secondary)",
+   "status": "INFO",
+   "detail": "estimate=0.0636, lower95=0.0000, p=0.1969, point_ok=False"
+  },
+  {
+   "section": "RESULT",
+   "check": "M2-curriculum G1/G0 (secondary, in-distribution)",
+   "status": "INFO",
+   "detail": "geomean_ratio=1.2733, log_lower95=0.2336, p=0.0001, point_ok=False"
+  },
+  {
+   "section": "RESULT",
+   "check": "verdict I1",
+   "status": "INFO",
+   "detail": "NOT MET"
+  },
+  {
+   "section": "RESULT",
+   "check": "verdict I2",
+   "status": "INFO",
+   "detail": "NOT MET"
+  },
+  {
+   "section": "RESULT",
+   "check": "verdict M1",
+   "status": "INFO",
+   "detail": "NOT MET"
+  },
+  {
+   "section": "RESULT",
+   "check": "verdict M2",
+   "status": "INFO",
+   "detail": "NOT MET"
+  },
+  {
+   "section": "RESULT",
+   "check": "verdict GATE_1_intelligence",
+   "status": "INFO",
+   "detail": "NOT MET"
+  },
+  {
+   "section": "RESULT",
+   "check": "verdict GATE_2_improver",
+   "status": "INFO",
+   "detail": "NOT MET"
+  },
+  {
+   "section": "RESULT",
+   "check": "verdict GATE_3_dual",
+   "status": "INFO",
+   "detail": "NOT MET"
+  },
+  {
+   "section": "RESULT",
+   "check": "verdict compounding_G2_over_G1",
+   "status": "INFO",
+   "detail": "NOT MET"
+  },
+  {
+   "section": "RESULT",
+   "check": "solve by family=latch",
+   "status": "INFO",
+   "detail": "G0 0.500, G1 0.850, G2 0.825, SHUFFLED_G2 0.850, RANDOM_ORDER 0.500"
+  },
+  {
+   "section": "RESULT",
+   "check": "solve by family=order",
+   "status": "INFO",
+   "detail": "G0 0.190, G1 0.190, G2 0.190, SHUFFLED_G2 0.190, RANDOM_ORDER 0.190"
+  },
+  {
+   "section": "RESULT",
+   "check": "solve by family=window",
+   "status": "INFO",
+   "detail": "G0 0.000, G1 0.000, G2 0.000, SHUFFLED_G2 0.000, RANDOM_ORDER 0.000"
+  },
+  {
+   "section": "RESULT",
+   "check": "solve by transfer=far",
+   "status": "INFO",
+   "detail": "G0 0.119, G1 0.119, G2 0.119, SHUFFLED_G2 0.119, RANDOM_ORDER 0.119"
+  },
+  {
+   "section": "RESULT",
+   "check": "solve by transfer=near",
+   "status": "INFO",
+   "detail": "G0 0.333, G1 0.567, G2 0.550, SHUFFLED_G2 0.567, RANDOM_ORDER 0.333"
+  },
+  {
+   "section": "RESULT",
+   "check": "cap rate (cells ending at budget)",
+   "status": "INFO",
+   "detail": "G0 0.823, G1 0.759, G2 0.764, SHUFFLED_G2 0.759, RANDOM_ORDER 0.823"
+  },
+  {
+   "section": "RESULT",
+   "check": "catalog twin inf_h10_cross_up_p (reported apart)",
+   "status": "INFO",
+   "detail": "G0 1.00, G1 1.00, G2 1.00, SHUFFLED_G2 1.00, RANDOM_ORDER 1.00"
+  }
+ ],
+ "results": {
+  "I1 G1-G0": {
+   "estimate": 0.06363636363636363,
+   "lower95": 0.0,
+   "p": 0.35336466353364665,
+   "point_ok": false
+  },
+  "I2 G2-SHUFFLED_G2": {
+   "estimate": -0.004545454545454545,
+   "lower95": -0.01818181818181818,
+   "p": 1.0,
+   "point_ok": false
+  },
+  "M1 G1-G0 log2 ops": {
+   "estimate": -0.5410912511940631,
+   "upper95": -0.03173068853145421,
+   "p": 0.0321967803219678,
+   "point_ok": false,
+   "both_solved_mean": -2.870497327637213,
+   "both_solved_n": 39
+  },
+  "M2 G1/G0 inventions per ops": {
+   "geomean_ratio": 1.3756800435335157,
+   "log_lower95": 0.24879773906372574,
+   "p": 9.999000099990002e-05,
+   "point_ok": false
+  },
+  "I3 G2-G1 (secondary)": {
+   "estimate": -0.004545454545454545,
+   "lower95": -0.01818181818181818,
+   "p": 1.0,
+   "point_ok": false
+  },
+  "M3 G2-G1 (secondary)": {
+   "estimate": 0.0014680652640206853,
+   "upper95": 0.004327467153886335,
+   "p": 1.0,
+   "point_ok": false,
+   "both_solved_mean": 0.006174954507625405,
+   "both_solved_n": 52
+  },
+  "M4 G2/G1 (secondary)": {
+   "geomean_ratio": 0.9824625744218232,
+   "log_lower95": -0.05124249649667045,
+   "p": 1.0,
+   "point_ok": false
+  },
+  "G1-RANDOM_ORDER (secondary)": {
+   "estimate": 0.06363636363636363,
+   "lower95": 0.0,
+   "p": 0.19688031196880312,
+   "point_ok": false
+  },
+  "M2-curriculum G1/G0 (secondary, in-distribution)": {
+   "geomean_ratio": 1.2733059314453146,
+   "log_lower95": 0.23364644502860688,
+   "p": 9.999000099990002e-05,
+   "point_ok": false
+  }
+ },
+ "verdicts": {
+  "I1": false,
+  "I2": false,
+  "M1": false,
+  "M2": false,
+  "GATE_1_intelligence": false,
+  "GATE_2_improver": false,
+  "GATE_3_dual": false,
+  "compounding_G2_over_G1": false
+ },
+ "compute_ratio_G1_G0": 0.9286133319967321
+}

@@ -1,0 +1,42 @@
+INTEGRITY PASS  heldout_tasks.py hash                              
+INTEGRITY PASS  frozen plan files (MANIFEST_INF1_PLAN.sha256)      all match
+INTEGRITY PASS  raw outputs (RAW_SHA256.txt)                       all match
+INTEGRITY PASS  drand round + randomness = sha256(signature)       round 6736165 at 2026-12-17T13:59:30+00:00 (BLS signature itself not checked: needs pairing crypto)
+INTEGRITY PASS  seed derivation from drand                         20 seeds; recomputed from plan formula
+INTEGRITY PASS  plan/scorer commits before seed round              4 commits checked; after round: none
+INTEGRITY PASS  prior G1 hash                                      d2efc6a4af9e
+INTEGRITY PASS  prior G2 hash                                      8b2a1eab48ab
+INTEGRITY PASS  lineage parents G1<-G0, G2<-G1                     
+INTEGRITY PASS  P2 = P1 + G1's counts (never smaller)              13 keys -> 13 keys
+INTEGRITY PASS  held-out grid complete (5 arms x 20 seeds x 12 tasks) 1200 rows, 1200 unique cells, 12 tasks
+SCIENCE   PASS  no solve beyond the 60,000-op budget               0 solved cells above budget
+SCIENCE   PASS  solved cells carry a program hash                  
+INTEGRITY PASS  improver grid complete (G0,G1,G2 x 10 seeds x 13 tasks) 
+SCIENCE   PASS  primary set = 11 tasks without the catalog twin    
+SCIENCE   PASS  compute rule: held-out ops G1/G0 <= 1.5            0.929
+RESULT    INFO  I1 G1-G0                                           estimate=0.0636, lower95=0.0000, p=0.3534, point_ok=False
+RESULT    INFO  I2 G2-SHUFFLED_G2                                  estimate=-0.0045, lower95=-0.0182, p=1.0000, point_ok=False
+RESULT    INFO  M1 G1-G0 log2 ops                                  estimate=-0.5411, upper95=-0.0317, p=0.0322, point_ok=False, both_solved_mean=-2.8705, both_solved_n=39
+RESULT    INFO  M2 G1/G0 inventions per ops                        geomean_ratio=1.3757, log_lower95=0.2488, p=0.0001, point_ok=False
+RESULT    INFO  I3 G2-G1 (secondary)                               estimate=-0.0045, lower95=-0.0182, p=1.0000, point_ok=False
+RESULT    INFO  M3 G2-G1 (secondary)                               estimate=0.0015, upper95=0.0043, p=1.0000, point_ok=False, both_solved_mean=0.0062, both_solved_n=52
+RESULT    INFO  M4 G2/G1 (secondary)                               geomean_ratio=0.9825, log_lower95=-0.0512, p=1.0000, point_ok=False
+RESULT    INFO  G1-RANDOM_ORDER (secondary)                        estimate=0.0636, lower95=0.0000, p=0.1969, point_ok=False
+RESULT    INFO  M2-curriculum G1/G0 (secondary, in-distribution)   geomean_ratio=1.2733, log_lower95=0.2336, p=0.0001, point_ok=False
+RESULT    INFO  verdict I1                                         NOT MET
+RESULT    INFO  verdict I2                                         NOT MET
+RESULT    INFO  verdict M1                                         NOT MET
+RESULT    INFO  verdict M2                                         NOT MET
+RESULT    INFO  verdict GATE_1_intelligence                        NOT MET
+RESULT    INFO  verdict GATE_2_improver                            NOT MET
+RESULT    INFO  verdict GATE_3_dual                                NOT MET
+RESULT    INFO  verdict compounding_G2_over_G1                     NOT MET
+RESULT    INFO  solve by family=latch                              G0 0.500, G1 0.850, G2 0.825, SHUFFLED_G2 0.850, RANDOM_ORDER 0.500
+RESULT    INFO  solve by family=order                              G0 0.190, G1 0.190, G2 0.190, SHUFFLED_G2 0.190, RANDOM_ORDER 0.190
+RESULT    INFO  solve by family=window                             G0 0.000, G1 0.000, G2 0.000, SHUFFLED_G2 0.000, RANDOM_ORDER 0.000
+RESULT    INFO  solve by transfer=far                              G0 0.119, G1 0.119, G2 0.119, SHUFFLED_G2 0.119, RANDOM_ORDER 0.119
+RESULT    INFO  solve by transfer=near                             G0 0.333, G1 0.567, G2 0.550, SHUFFLED_G2 0.567, RANDOM_ORDER 0.333
+RESULT    INFO  cap rate (cells ending at budget)                  G0 0.823, G1 0.759, G2 0.764, SHUFFLED_G2 0.759, RANDOM_ORDER 0.823
+RESULT    INFO  catalog twin inf_h10_cross_up_p (reported apart)   G0 1.00, G1 1.00, G2 1.00, SHUFFLED_G2 1.00, RANDOM_ORDER 1.00
+
+CHECKS: PASS

@@ -1,0 +1,132 @@
+{
+ "cap_rate": {
+  "G0": 0.8227272727272728,
+  "G1": 0.759090909090909,
+  "G2": 0.7636363636363637,
+  "RANDOM_ORDER": 0.8227272727272728,
+  "SHUFFLED_G2": 0.759090909090909
+ },
+ "improver_curriculum_secondary_in_distribution": {
+  "M2cur_G1_G0": {
+   "lower95_log": 0.23371079043389353,
+   "p": 9.999000099990002e-05,
+   "ratio": 1.2733059314453148
+  },
+  "M2cur_G2_G1": {
+   "lower95_log": 2.7113011310753166e-05,
+   "p": 9.999000099990002e-05,
+   "ratio": 1.0000361855985325
+  },
+  "label": "secondary, in-distribution (P1 learned from these functions)",
+  "n_duplicates": 0,
+  "n_missing": 0
+ },
+ "inputs": {
+  "/root/cain-work/project-genesis-recursive-improver-20261217/inf1/results/heldout.jsonl": "f34d7457d5c0452a10eb5237a6a38f9999622e2136bb1a8fa12ebba6071a2ff1",
+  "/root/cain-work/project-genesis-recursive-improver-20261217/inf1/results/improver.jsonl": "786fb8b64bbd728a3389308b328ff335b8989032dd78016ab4a98879ee6dd4d0"
+ },
+ "missing": [],
+ "n_duplicates": 0,
+ "n_missing": 0,
+ "n_rows_heldout": 1200,
+ "ops_ratio_G1_G0": 0.9286129028526925,
+ "scorer": "B (cbace5) score_inf1.py",
+ "solve_rate": {
+  "G0": 0.17727272727272728,
+  "G1": 0.2409090909090909,
+  "G2": 0.23636363636363636,
+  "RANDOM_ORDER": 0.17727272727272728,
+  "SHUFFLED_G2": 0.2409090909090909
+ },
+ "tests": {
+  "I1": {
+   "a": "G1",
+   "b": "G0",
+   "holm_reject": false,
+   "lower95": 0.0,
+   "p": 0.35336466353364665,
+   "pass": false,
+   "point": 0.06363636363636363
+  },
+  "I2": {
+   "a": "G2",
+   "b": "SHUFFLED_G2",
+   "holm_reject": false,
+   "lower95": -0.018181818181818188,
+   "p": 1.0,
+   "pass": false,
+   "point": -0.004545454545454547
+  },
+  "I3": {
+   "a": "G2",
+   "b": "G1",
+   "lower95": -0.018181818181818188,
+   "meets_thresholds": false,
+   "p": 1.0,
+   "point": -0.004545454545454547
+  },
+  "Isec_rand": {
+   "a": "G1",
+   "b": "RANDOM_ORDER",
+   "lower95": 0.0,
+   "p": 0.20007999200079993,
+   "point": 0.06363636363636363
+  },
+  "M1": {
+   "a": "G1",
+   "b": "G0",
+   "holm_reject": true,
+   "p": 0.031296870312968704,
+   "pass": false,
+   "point": -0.5410912511940631,
+   "secondary_solved_by_both": {
+    "cells": 39,
+    "mean_log2_diff": -2.870497327637213
+   },
+   "upper95": -0.031404301282064166
+  },
+  "M2": {
+   "a": "G1",
+   "b": "G0",
+   "holm_reject": true,
+   "lower95_log": 0.2493448147302407,
+   "p": 9.999000099990002e-05,
+   "pass": false,
+   "ratio": 1.3756800435335157
+  },
+  "M3": {
+   "a": "G2",
+   "b": "G1",
+   "meets_thresholds": false,
+   "p": 1.0,
+   "point": 0.0014680652640206853,
+   "secondary_solved_by_both": {
+    "cells": 52,
+    "mean_log2_diff": 0.006174954507625405
+   },
+   "upper95": 0.004135729298923413
+  },
+  "M4": {
+   "a": "G2",
+   "b": "G1",
+   "lower95_log": -0.05124220261472969,
+   "meets_thresholds": false,
+   "p": 1.0,
+   "ratio": 0.9824625744218232
+  }
+ },
+ "total_ops": {
+  "G0": 11671605,
+  "G1": 10838403,
+  "G2": 10847716,
+  "RANDOM_ORDER": 11590435,
+  "SHUFFLED_G2": 10831128
+ },
+ "verdict": {
+  "compounding_G2_over_G1": false,
+  "gate1_intelligence": false,
+  "gate2_improver": false,
+  "gate3_dual": false,
+  "label": "no improvement shown"
+ }
+}

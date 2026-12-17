@@ -63,4 +63,18 @@ RSI-SO-4 final: the successor's advantage is present from generation 1, and proc
 
 ## 4. Re-execution result
 
-PENDING: filled in when `genesis-so2-rerunA` finishes.
+**Reproduced exactly.** The original runner was re-executed on the SO-2 CONFIRM-A seed set (20 seeds, 12 arms = 240 runs) and finished at 15:53 UTC on 17 Dec 2026, exit 0. `compare_rerun.py` compares each (arm, seed) pair with the published `RSI_SO2_CONFIRM_A.json` on final solve, final ops, false positives, trajectory, library size, V5/V6 unlock and per-task finals:
+
+```
+pairs 240; identical on all compared fields 240; differing 0
+errors in re-run: 0
+```
+
+Re-run output: `baseline/rerun/RERUN_SO2_CONFIRM_A.json`, sha256 `6a421778b71491c6c1daa9a2a98ed8a7baa362412a32cccf5195e6ca6f3fd5f3`.
+
+Conditions:
+- The runner's paths were patched to a separate folder (`baseline/rerun/PATH_PATCH.diff`), so its hash differs from the frozen runner.
+- `cain.ksr81r` and `cain.rsi42`, which are missing from the public repository, were supplied from local copies (`baseline/rerun/DEPENDENCY_HASHES.txt`). The `cain.ksr81r` copy matches the hashes pinned in HDA-1's preregistration; `cain.rsi42` is not pinned anywhere.
+- The run was paused (SIGSTOP) from about 13:05 to 15:06 UTC while INF-1 ran.
+
+So the published SO-2 numbers come from this code, and the result is deterministic. The run does **not** cure the problems in §2 and §3: the 3 same-function held-out tasks and the expressibility finding still stand.

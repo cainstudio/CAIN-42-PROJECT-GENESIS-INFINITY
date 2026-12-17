@@ -60,6 +60,243 @@
    },
    "verification": "INTERNALLY REPRODUCED (re-scored); not independently replicated",
    "generation_id": "8a68e61f503f9003b97f2c38ae259f169f7c8a3998fe836d0a9ab22e4fad0d2b"
+  },
+  {
+   "lineage": "GENESIS-INF-1",
+   "intelligence_engine": {
+    "name": "INF-1 inventor over frozen V0 micro-IR",
+    "repo": "cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY",
+    "path": "inf1/inventor.py",
+    "plan_commit": "cfe727b"
+   },
+   "human_intervention": "inventor, search space, features, learning rule, held-out functions and plan written by a Claude session (recorded in inf1/PLAN.md)",
+   "rejected_mechanisms": [],
+   "evaluation": {
+    "heldout": "11 primary INF-1 functions (inf_h10 catalog twin reported apart)",
+    "seeds": "20, from drand round 6736165",
+    "budget_ops_per_task": 60000,
+    "scorers": "A 014defc, B e66c731, third path verifier/inf1_verify.py (b08152); all three agree"
+   },
+   "index": 0,
+   "name": "G0",
+   "parent_id": null,
+   "created_at": "2026-12-17T13:03:00Z",
+   "improver": {
+    "name": "inventor with no prior (fixed enumeration order)"
+   },
+   "inherited_knowledge": [],
+   "new_mechanisms": [],
+   "compute": {
+    "learn_ops": 3137840,
+    "heldout_cpu_s": 478.7,
+    "gpu": "none",
+    "api": "none"
+   },
+   "axes": {
+    "intelligence": {
+     "heldout_solve": 0.1773
+    },
+    "improver": {
+     "note": "reference generation"
+    }
+   },
+   "gates": {
+    "GATE_1": {
+     "status": "REFERENCE"
+    }
+   },
+   "verification": {
+    "report": "verifier/reports/inf1.txt"
+   },
+   "generation_id": "1e95c7a15194e9fa834c867669170a091a18f4010c2fe72be5cea65035e5fb35"
+  },
+  {
+   "lineage": "GENESIS-INF-1",
+   "intelligence_engine": {
+    "name": "INF-1 inventor over frozen V0 micro-IR",
+    "repo": "cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY",
+    "path": "inf1/inventor.py",
+    "plan_commit": "cfe727b"
+   },
+   "human_intervention": "inventor, search space, features, learning rule, held-out functions and plan written by a Claude session (recorded in inf1/PLAN.md)",
+   "rejected_mechanisms": [],
+   "evaluation": {
+    "heldout": "11 primary INF-1 functions (inf_h10 catalog twin reported apart)",
+    "seeds": "20, from drand round 6736165",
+    "budget_ops_per_task": 60000,
+    "scorers": "A 014defc, B e66c731, third path verifier/inf1_verify.py (b08152); all three agree"
+   },
+   "index": 1,
+   "name": "G1",
+   "parent_id": "1e95c7a15194e9fa834c867669170a091a18f4010c2fe72be5cea65035e5fb35",
+   "created_at": "2026-12-17T13:03:00Z",
+   "improver": {
+    "name": "inventor + learned prior G1",
+    "prior_sha256": "d2efc6a4af9eb7369f546e476103580694cc38119976dcfe73150ee964f84452"
+   },
+   "inherited_knowledge": [
+    "G0 verified inventions on the curriculum"
+   ],
+   "new_mechanisms": [
+    "learned search-order prior P1 (reordering of a fixed space; not a change to the learning rule)"
+   ],
+   "compute": {
+    "learn_ops": 2496367,
+    "heldout_cpu_s": 483.6,
+    "gpu": "none",
+    "api": "none"
+   },
+   "axes": {
+    "intelligence": {
+     "heldout_solve": 0.2409
+    },
+    "improver": {
+     "M1_log2_ops": -0.5411,
+     "M2_inventions_ratio": 1.3757,
+     "label": "NO_IMPROVEMENT"
+    }
+   },
+   "gates": {
+    "GATE_1_intelligence": {
+     "status": "NOT MET",
+     "evidence": [
+      "verifier/reports/inf1.txt"
+     ],
+     "I1": {
+      "contrast": "G1-G0",
+      "estimate": 0.0636,
+      "lower95": 0.0,
+      "p": 0.35336466353364665,
+      "threshold_ok": false,
+      "bound_ok": false,
+      "holm_ok": false,
+      "pass": false
+     }
+    },
+    "GATE_2_improver": {
+     "status": "NOT MET",
+     "evidence": [
+      "verifier/reports/inf1.txt"
+     ],
+     "M1": {
+      "contrast": "log2 ops G1-G0 (held-out, 11 tasks)",
+      "estimate": -0.5411,
+      "upper95": -0.0314,
+      "p": 0.031296870312968704,
+      "threshold_ok": false,
+      "bound_ok": true,
+      "holm_ok": true,
+      "pass": false
+     },
+     "M2": {
+      "contrast": "verified inventions per 100k ops G1/G0 (held-out, geometric mean of per-seed ratios, +0.5)",
+      "estimate": 1.3757,
+      "lower95_logratio": 0.2493,
+      "p": 9.999000099990002e-05,
+      "threshold_ok": false,
+      "bound_ok": true,
+      "holm_ok": true,
+      "pass": false
+     }
+    },
+    "GATE_3_dual": {
+     "status": "NOT MET"
+    }
+   },
+   "verification": {
+    "report": "verifier/reports/inf1.txt"
+   },
+   "generation_id": "6d00d0629da2e9f79dff48d2bd49a4e9bab60abaa98921e62173bbef9dcf65db"
+  },
+  {
+   "lineage": "GENESIS-INF-1",
+   "intelligence_engine": {
+    "name": "INF-1 inventor over frozen V0 micro-IR",
+    "repo": "cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY",
+    "path": "inf1/inventor.py",
+    "plan_commit": "cfe727b"
+   },
+   "human_intervention": "inventor, search space, features, learning rule, held-out functions and plan written by a Claude session (recorded in inf1/PLAN.md)",
+   "rejected_mechanisms": [],
+   "evaluation": {
+    "heldout": "11 primary INF-1 functions (inf_h10 catalog twin reported apart)",
+    "seeds": "20, from drand round 6736165",
+    "budget_ops_per_task": 60000,
+    "scorers": "A 014defc, B e66c731, third path verifier/inf1_verify.py (b08152); all three agree"
+   },
+   "index": 2,
+   "name": "G2",
+   "parent_id": "6d00d0629da2e9f79dff48d2bd49a4e9bab60abaa98921e62173bbef9dcf65db",
+   "created_at": "2026-12-17T13:03:00Z",
+   "improver": {
+    "name": "inventor + learned prior G2",
+    "prior_sha256": "8b2a1eab48abcbadd197a849e1cb92d74728d1a98d879f66ae4a45878269a811"
+   },
+   "inherited_knowledge": [
+    "prior of G1"
+   ],
+   "new_mechanisms": [
+    "prior P2 = P1 + G1 counts"
+   ],
+   "compute": {
+    "learn_ops": null,
+    "heldout_cpu_s": 485.8,
+    "gpu": "none",
+    "api": "none"
+   },
+   "axes": {
+    "intelligence": {
+     "heldout_solve": 0.2364
+    },
+    "improver": {
+     "I3": -0.0045,
+     "M4": 0.9825,
+     "label": "NOT_COMPOUNDING (plateau or regression on at least one test)"
+    }
+   },
+   "gates": {
+    "compounding_G2_over_G1": {
+     "status": "NOT MET",
+     "evidence": [
+      "verifier/reports/inf1.txt"
+     ],
+     "I3": {
+      "estimate": -0.0045,
+      "lower95": -0.0182,
+      "p": 1.0,
+      "pass": false
+     },
+     "M3": {
+      "estimate": 0.0015,
+      "upper95": 0.0041,
+      "p": 1.0,
+      "pass": false
+     },
+     "M4": {
+      "estimate": 0.9825,
+      "lower95_logratio": -0.0512,
+      "p": 1.0,
+      "pass": false
+     }
+    },
+    "I2_content_over_shuffled": {
+     "status": "NOT MET",
+     "I2": {
+      "contrast": "G2-SHUFFLED_G2",
+      "estimate": -0.0045,
+      "lower95": -0.0182,
+      "p": 1.0,
+      "threshold_ok": false,
+      "bound_ok": false,
+      "holm_ok": false,
+      "pass": false
+     }
+    }
+   },
+   "verification": {
+    "report": "verifier/reports/inf1.txt"
+   },
+   "generation_id": "4f0c466c76a9ea6c1869ac3afdaf5c72c310b05013c05d0cf5b01623c43538e8"
   }
  ]
 }
