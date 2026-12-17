@@ -1,0 +1,5 @@
+{"task": "nb_dev_regime", "seed": 560001, "status": "solved", "ops": 36458, "sec": 1.8, "stage2": {"op": "if_pos_idx", "args": [{"op": "add", "args": ["acc", {"op": "mul", "args": [{"op": "sub", "args": ["x", "prev_x"]}, {"op": "sub", "args": ["x", "prev_x"]}]}]}, "acc"]}}
+{"task": "nb_dev_regime", "seed": 560002, "status": "solved", "ops": 36165, "sec": 1.9, "stage2": {"op": "if_pos_idx", "args": [{"op": "add", "args": ["acc", {"op": "mul", "args": [{"op": "sub", "args": ["x", "prev_x"]}, {"op": "sub", "args": ["x", "prev_x"]}]}]}, "acc"]}}
+{"task": "nb_dev_window_span", "seed": 560001, "status": "budget", "ops": 3000001, "sec": 217.8, "stage2": null}
+
+[exited with code 144]
