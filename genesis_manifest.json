@@ -1,0 +1,79 @@
+{
+ "schema": "genesis-inf.manifest.v1",
+ "package_root": ".",
+ "files": [
+  {
+   "path": "ledger/genesis_ledger.json",
+   "sha256": "e305e1779ac9908fbc216428b5e4d2408ccdf1da6ef68bc370e7110341deb13e"
+  },
+  {
+   "path": "ledger/lineage.json",
+   "sha256": "5b5b2330758ce73ec43feef8734cb8ee4dc6f713579558493e7aeb0a29d6af6e"
+  },
+  {
+   "path": "ledger/build_ledger.py",
+   "sha256": "e46c1354bb462fb17171dbb166a7331d753737344fc7fed0f339ca8dd3a75102"
+  },
+  {
+   "path": "ledger/add_generation.py",
+   "sha256": "d8412628bd81854f0eba7674297f04fd4fed6249c3135a30b08882d8b89f1737"
+  },
+  {
+   "path": "verifier/genesis_verify.py",
+   "sha256": "a5db23d28874c247ddb38b5dd742d8452957df8e22d76277fc403ac5a543aa26"
+  },
+  {
+   "path": "verifier/tamper_test.py",
+   "sha256": "0dab82c3da6065a32fcbc211d84b172232128e7651ead6fe8a6391cd1a0ca58f"
+  },
+  {
+   "path": "verifier/manifests/so2_manifest.json",
+   "sha256": "3aa09a767ba961ca000665766658c4ea6ea495eb9bf39846c012261774ba2102"
+  },
+  {
+   "path": "verifier/manifests/make_so2_manifest.py",
+   "sha256": "0042c4d4c637c60caa6e914e2dfca91453fccd97aa2f8320d5c147aba8c403a1"
+  },
+  {
+   "path": "verifier/reports/so2.txt",
+   "sha256": "1a720ebd78489d3859d7d1311066b0009cb24c99cb844fe5707a6cfa786ef256"
+  },
+  {
+   "path": "verifier/reports/so2.json",
+   "sha256": "55807fd1710d8f13b087e6b4dd86cdf2342b67a0086c5ae0344f75a13bbe705f"
+  },
+  {
+   "path": "verifier/reports/inf1_contamination.txt",
+   "sha256": "4151a0a3d7862d9215ec8855419c4d90c2ce0d2c639ca33a1674763708b019a2"
+  },
+  {
+   "path": "verifier/reports/tamper.txt",
+   "sha256": "b76d43058bf66d8fc263da01742149caa21e6902b3f2abf056134225bd10d6cb"
+  },
+  {
+   "path": "verifier/README.md",
+   "sha256": "4e43af1a7f11ab35f8f03f979a50d2ffae6bf470fd0fee09d269ea2cd4b3690c"
+  },
+  {
+   "path": "verify.sh",
+   "sha256": "a1d65ee39b6efc38b66176cb0350bf24590e1132bea932c66aecc4a7935b5a8f"
+  }
+ ],
+ "lineage": [
+  "ledger/lineage.json"
+ ],
+ "status_lines": [
+  {
+   "file": "ledger/genesis_ledger.json",
+   "must_contain": [
+    "AGI: NOT ESTABLISHED",
+    "RSI: EXPERIMENTAL",
+    "LEVEL E: NOT ESTABLISHED"
+   ],
+   "must_not_contain": [
+    "0 replications",
+    "\"INDEPENDENTLY REPLICATED\": 0"
+   ]
+  }
+ ]
+}

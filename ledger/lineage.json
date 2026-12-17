@@ -1,0 +1,65 @@
+{
+ "schema": "genesis-inf.lineage.v1",
+ "rule": "generation_id = sha256 of the canonical JSON record without generation_id; append only",
+ "generations": [
+  {
+   "lineage": "GENESIS-INF",
+   "index": 0,
+   "name": "G0",
+   "parent_id": null,
+   "created_at": "2026-12-12T00:51:30Z",
+   "intelligence_engine": {
+    "name": "FULL_RECURSIVE_META_V3 (frozen V0 IR + V5/V6 hand families)",
+    "repo": "cainstudio/cain-42-meta-evolution-2026-12-12",
+    "commit": "0c8f275"
+   },
+   "improver": {
+    "name": "recurring-failure trigger unlocking hand-written V5/V6 families",
+    "repo": "cainstudio/cain-42-meta-evolution-2026-12-12",
+    "commit": "0c8f275"
+   },
+   "inherited_knowledge": [],
+   "new_mechanisms": [
+    "V5 WINDOW_SPAN/LATCH families",
+    "V6 WINDOW_KTH family"
+   ],
+   "rejected_mechanisms": [
+    "adaptive trigger selection (RSI-SO-3)",
+    "Level 5 outer rules (RSI-HO-5)"
+   ],
+   "evaluation": {
+    "heldout": "11 SO-2 tasks (3 are development twins)",
+    "seeds": "drand 6720161/6720162, 20+20",
+    "budget_ops_per_task": 1200
+   },
+   "compute": {
+    "total_ops_mean_A": 71627.4,
+    "unit": "counted operations",
+    "cpu_seconds": "not recorded per row",
+    "gpu": "none",
+    "api": "none"
+   },
+   "human_intervention": "V5/V6 families, trigger and runner written by Claude from development seeds (disclosed in preregistration)",
+   "axes": {
+    "intelligence": {
+     "final_process_solve_A": 0.8773,
+     "final_process_solve_B": null
+    },
+    "improver": {
+     "note": "G0 is the reference; improver skill is measured only relative to a successor"
+    }
+   },
+   "gates": {
+    "GATE_0": {
+     "status": "PARTIAL",
+     "evidence": [
+      "verifier/reports/so2.txt"
+     ],
+     "limits": "numbers re-scored exactly; code re-execution of set A pending (unit genesis-so2-rerunA)"
+    }
+   },
+   "verification": "INTERNALLY REPRODUCED (re-scored); not independently replicated",
+   "generation_id": "8a68e61f503f9003b97f2c38ae259f169f7c8a3998fe836d0a9ab22e4fad0d2b"
+  }
+ ]
+}

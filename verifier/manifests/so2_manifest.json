@@ -1,0 +1,436 @@
+{
+ "schema": "genesis-inf.manifest.v1",
+ "package": "cainstudio/cain-42-meta-evolution-2026-12-12",
+ "package_commit": "0c8f275",
+ "package_root": ".",
+ "sha256sums": [
+  "CAIN_META_EVOLUTION_2026-12-12/SHA256SUMS.txt",
+  {
+   "file": "CAIN_META_EVOLUTION_2026-12-12/SHA256SUMS_SO4.txt",
+   "base": "."
+  }
+ ],
+ "merkle": [
+  {
+   "file": "CAIN_META_EVOLUTION_2026-12-12/MERKLE.json",
+   "leaves_from": "CAIN_META_EVOLUTION_2026-12-12/SHA256SUMS.txt",
+   "rule": "hexname"
+  },
+  {
+   "file": "CAIN_META_EVOLUTION_2026-12-12/MERKLE_SO4.json",
+   "base": ".",
+   "rule": "dup-raw"
+  }
+ ],
+ "timestamps": [
+  {
+   "document": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_PREREGISTRATION.json",
+   "tsr": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_PREREGISTRATION.tsr",
+   "frozen_at_field": "frozen_at",
+   "must_precede": [
+    "CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_CONFIRM_A.json:generated_at",
+    "CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_CONFIRM_B.json:generated_at"
+   ]
+  },
+  {
+   "document": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO3_PREREGISTRATION.json",
+   "tsr": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO3_PREREGISTRATION.tsr",
+   "frozen_at_field": "frozen_at",
+   "must_precede": [
+    "CAIN_META_EVOLUTION_2026-12-12/RSI_SO3_CONFIRM_A.json:generated_at",
+    "CAIN_META_EVOLUTION_2026-12-12/RSI_SO3_CONFIRM_B.json:generated_at"
+   ]
+  },
+  {
+   "document": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO4_PREREGISTRATION.json",
+   "tsr": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO4_PREREGISTRATION.tsr",
+   "frozen_at_field": "frozen_at",
+   "must_precede": [
+    "CAIN_META_EVOLUTION_2026-12-12/RSI_SO4_CONFIRM_A.json:generated_at",
+    "CAIN_META_EVOLUTION_2026-12-12/RSI_SO4_CONFIRM_B.json:generated_at"
+   ]
+  },
+  {
+   "document": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO4_FINAL_PREREGISTRATION.json",
+   "tsr": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO4_FINAL_PREREGISTRATION.tsr",
+   "frozen_at_field": "frozen_at",
+   "must_precede": [
+    "CAIN_META_EVOLUTION_2026-12-12/RSI_SO4F_CONFIRM_A.json:generated_at",
+    "CAIN_META_EVOLUTION_2026-12-12/RSI_SO4F_CONFIRM_B.json:generated_at"
+   ]
+  }
+ ],
+ "seeds": [
+  {
+   "file": "CAIN_META_EVOLUTION_2026-12-12/seeds_so2_A.txt",
+   "results": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_CONFIRM_A.json",
+   "arm_key": "arm"
+  },
+  {
+   "file": "CAIN_META_EVOLUTION_2026-12-12/seeds_so2_B.txt",
+   "results": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_CONFIRM_B.json",
+   "arm_key": "arm"
+  },
+  {
+   "file": "CAIN_META_EVOLUTION_2026-12-12/seeds_so3_A.txt",
+   "results": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO3_CONFIRM_A.json",
+   "arm_key": "so3_arm"
+  },
+  {
+   "file": "CAIN_META_EVOLUTION_2026-12-12/seeds_so3_B.txt",
+   "results": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO3_CONFIRM_B.json",
+   "arm_key": "so3_arm"
+  },
+  {
+   "file": "CAIN_META_EVOLUTION_2026-12-12/seeds_so4_A.txt",
+   "results": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO4_CONFIRM_A.json",
+   "arm_key": "arm"
+  },
+  {
+   "file": "CAIN_META_EVOLUTION_2026-12-12/seeds_so4_B.txt",
+   "results": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO4_CONFIRM_B.json",
+   "arm_key": "arm"
+  },
+  {
+   "file": "CAIN_META_EVOLUTION_2026-12-12/seeds_so4f_A.txt",
+   "results": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO4F_CONFIRM_A.json",
+   "arm_key": "arm"
+  },
+  {
+   "file": "CAIN_META_EVOLUTION_2026-12-12/seeds_so4f_B.txt",
+   "results": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO4F_CONFIRM_B.json",
+   "arm_key": "arm"
+  }
+ ],
+ "claims": [
+  {
+   "id": "SO2-P1-A",
+   "family": "SO2-A",
+   "results": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_CONFIRM_A.json",
+   "metric": "final_process_solve",
+   "arm": "FULL_RECURSIVE_META_V3",
+   "control": "NO_V5_EVOLUTION",
+   "sesoi": 0.05,
+   "verdict": "SUPPORTED",
+   "published": {
+    "mean": 0.2318,
+    "ci": [
+     0.1916,
+     0.272
+    ]
+   }
+  },
+  {
+   "id": "SO2-P1-B",
+   "family": "SO2-B",
+   "results": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_CONFIRM_B.json",
+   "metric": "final_process_solve",
+   "arm": "FULL_RECURSIVE_META_V3",
+   "control": "NO_V5_EVOLUTION",
+   "sesoi": 0.05,
+   "verdict": "SUPPORTED",
+   "published": {
+    "mean": 0.2318,
+    "ci": [
+     0.1941,
+     0.2696
+    ]
+   }
+  },
+  {
+   "id": "SO2-P2-A",
+   "family": "SO2-A",
+   "results": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_CONFIRM_A.json",
+   "metric": "final_process_solve",
+   "arm": "FULL_RECURSIVE_META_V3",
+   "control": "FROZEN_META_NO_UPDATES",
+   "sesoi": 0.05,
+   "verdict": "SUPPORTED",
+   "published": {
+    "mean": 0.2182,
+    "ci": [
+     0.1833,
+     0.2531
+    ]
+   }
+  },
+  {
+   "id": "SO2-P2-B",
+   "family": "SO2-B",
+   "results": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_CONFIRM_B.json",
+   "metric": "final_process_solve",
+   "arm": "FULL_RECURSIVE_META_V3",
+   "control": "FROZEN_META_NO_UPDATES",
+   "sesoi": 0.05,
+   "verdict": "SUPPORTED",
+   "published": {
+    "mean": 0.2318,
+    "ci": [
+     0.1851,
+     0.2786
+    ]
+   }
+  },
+  {
+   "id": "SO2-P3-A",
+   "family": "SO2-A",
+   "results": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_CONFIRM_A.json",
+   "metric": "final_process_solve",
+   "arm": "FULL_RECURSIVE_META_V3",
+   "control": "COMPUTE_MATCHED_SEARCH_CONTROL",
+   "sesoi": 0.1,
+   "verdict": "SUPPORTED",
+   "published": {
+    "mean": 0.4364,
+    "ci": [
+     0.4068,
+     0.466
+    ]
+   }
+  },
+  {
+   "id": "SO2-P3-B",
+   "family": "SO2-B",
+   "results": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_CONFIRM_B.json",
+   "metric": "final_process_solve",
+   "arm": "FULL_RECURSIVE_META_V3",
+   "control": "COMPUTE_MATCHED_SEARCH_CONTROL",
+   "sesoi": 0.1,
+   "verdict": "SUPPORTED",
+   "published": {
+    "mean": 0.4364,
+    "ci": [
+     0.4009,
+     0.4718
+    ]
+   }
+  },
+  {
+   "id": "SO2-P4-A",
+   "family": "SO2-A",
+   "results": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_CONFIRM_A.json",
+   "metric": "final_process_solve",
+   "arm": "FULL_RECURSIVE_META_V3",
+   "control": "HUMAN_DESIGNED_META",
+   "sesoi": 0.1,
+   "verdict": "SUPPORTED",
+   "published": {
+    "mean": 0.4273,
+    "ci": [
+     0.3932,
+     0.4614
+    ]
+   }
+  },
+  {
+   "id": "SO2-P4-B",
+   "family": "SO2-B",
+   "results": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_CONFIRM_B.json",
+   "metric": "final_process_solve",
+   "arm": "FULL_RECURSIVE_META_V3",
+   "control": "HUMAN_DESIGNED_META",
+   "sesoi": 0.1,
+   "verdict": "SUPPORTED",
+   "published": {
+    "mean": 0.4318,
+    "ci": [
+     0.3956,
+     0.468
+    ]
+   }
+  },
+  {
+   "id": "SO2-S3-A",
+   "family": "SO2-A",
+   "results": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_CONFIRM_A.json",
+   "metric": "final_process_solve",
+   "arm": "FULL_RECURSIVE_META_V3",
+   "control": "NO_FAILURE_MEMORY",
+   "sesoi": 0.0,
+   "verdict": "NOT SUPPORTED",
+   "published": {
+    "mean": -0.0136
+   }
+  },
+  {
+   "id": "SO2-S3-B",
+   "family": "SO2-B",
+   "results": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_CONFIRM_B.json",
+   "metric": "final_process_solve",
+   "arm": "FULL_RECURSIVE_META_V3",
+   "control": "NO_FAILURE_MEMORY",
+   "sesoi": 0.0,
+   "verdict": "NOT SUPPORTED",
+   "published": {
+    "mean": 0.0091
+   }
+  },
+  {
+   "id": "SO2-S4-A",
+   "family": "SO2-A",
+   "results": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_CONFIRM_A.json",
+   "metric": "final_process_solve",
+   "arm": "FULL_RECURSIVE_META_V3",
+   "control": "NO_META_DIAGNOSIS",
+   "sesoi": 0.0,
+   "verdict": "NOT SUPPORTED",
+   "published": {
+    "mean": -0.0136
+   }
+  },
+  {
+   "id": "SO2-S4-B",
+   "family": "SO2-B",
+   "results": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_CONFIRM_B.json",
+   "metric": "final_process_solve",
+   "arm": "FULL_RECURSIVE_META_V3",
+   "control": "NO_META_DIAGNOSIS",
+   "sesoi": 0.0,
+   "verdict": "NOT SUPPORTED",
+   "published": {
+    "mean": 0.0091
+   }
+  },
+  {
+   "id": "SO2-P5-A",
+   "family": "SO2-A",
+   "results": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_CONFIRM_A.json",
+   "metric": "trajectory.4",
+   "control_metric": "trajectory.0",
+   "arm": "FULL_RECURSIVE_META_V3",
+   "sesoi": 0.1,
+   "verdict": "SUPPORTED",
+   "published": {
+    "mean": 0.1818,
+    "ci": [
+     0.105,
+     0.2587
+    ]
+   }
+  },
+  {
+   "id": "SO2-P5-B",
+   "family": "SO2-B",
+   "results": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_CONFIRM_B.json",
+   "metric": "trajectory.4",
+   "control_metric": "trajectory.0",
+   "arm": "FULL_RECURSIVE_META_V3",
+   "sesoi": 0.1,
+   "verdict": "SUPPORTED",
+   "published": {
+    "mean": 0.2227,
+    "ci": [
+     0.136,
+     0.3095
+    ]
+   }
+  },
+  {
+   "id": "SO3-ADAPTIVE-v-1-A",
+   "family": "SO3-A",
+   "results": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO3_CONFIRM_A.json",
+   "arm_key": "so3_arm",
+   "metric": "final_process_solve",
+   "arm": "ADAPTIVE_TRIGGER",
+   "control": "FIXED_TRIGGER_1",
+   "sesoi": 0.03,
+   "verdict": "NOT SUPPORTED"
+  },
+  {
+   "id": "SO3-ADAPTIVE-v-2-A",
+   "family": "SO3-A",
+   "results": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO3_CONFIRM_A.json",
+   "arm_key": "so3_arm",
+   "metric": "final_process_solve",
+   "arm": "ADAPTIVE_TRIGGER",
+   "control": "FIXED_TRIGGER_2",
+   "sesoi": 0.03,
+   "verdict": "NOT SUPPORTED"
+  },
+  {
+   "id": "SO3-ADAPTIVE-v-3-A",
+   "family": "SO3-A",
+   "results": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO3_CONFIRM_A.json",
+   "arm_key": "so3_arm",
+   "metric": "final_process_solve",
+   "arm": "ADAPTIVE_TRIGGER",
+   "control": "FIXED_TRIGGER_3",
+   "sesoi": 0.03,
+   "verdict": "NOT SUPPORTED"
+  },
+  {
+   "id": "SO3-ADAPTIVE-v-1-B",
+   "family": "SO3-B",
+   "results": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO3_CONFIRM_B.json",
+   "arm_key": "so3_arm",
+   "metric": "final_process_solve",
+   "arm": "ADAPTIVE_TRIGGER",
+   "control": "FIXED_TRIGGER_1",
+   "sesoi": 0.03,
+   "verdict": "NOT SUPPORTED"
+  },
+  {
+   "id": "SO3-ADAPTIVE-v-2-B",
+   "family": "SO3-B",
+   "results": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO3_CONFIRM_B.json",
+   "arm_key": "so3_arm",
+   "metric": "final_process_solve",
+   "arm": "ADAPTIVE_TRIGGER",
+   "control": "FIXED_TRIGGER_2",
+   "sesoi": 0.03,
+   "verdict": "NOT SUPPORTED"
+  },
+  {
+   "id": "SO3-ADAPTIVE-v-3-B",
+   "family": "SO3-B",
+   "results": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO3_CONFIRM_B.json",
+   "arm_key": "so3_arm",
+   "metric": "final_process_solve",
+   "arm": "ADAPTIVE_TRIGGER",
+   "control": "FIXED_TRIGGER_3",
+   "sesoi": 0.03,
+   "verdict": "NOT SUPPORTED"
+  }
+ ],
+ "compute": [
+  {
+   "id": "SO2-total_ops-A",
+   "results": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_CONFIRM_A.json",
+   "row_field": "total_ops",
+   "summary_file": "CAIN_META_EVOLUTION_2026-12-12/COMPUTE_ACCOUNTING.json",
+   "summary_path": "salts.A.{arm}.total_ops",
+   "tol": 0.051
+  },
+  {
+   "id": "SO2-total_ops-B",
+   "results": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_CONFIRM_B.json",
+   "row_field": "total_ops",
+   "summary_file": "CAIN_META_EVOLUTION_2026-12-12/COMPUTE_ACCOUNTING.json",
+   "summary_path": "salts.B.{arm}.total_ops",
+   "tol": 0.051
+  }
+ ],
+ "contamination": [
+  {
+   "id": "SO2-heldout-v-dev",
+   "development": [
+    {
+     "module": "cain/meta_v3/newbench.py",
+     "id_regex": "^nb_dev_"
+    }
+   ],
+   "heldout": {
+    "module": "cain/meta_v3/newbench.py",
+    "id_regex": "^nb_(?!dev_)"
+   }
+  }
+ ],
+ "status_lines": [
+  {
+   "file": "CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_REPORT.md",
+   "must_contain": [
+    "AGI: NOT ESTABLISHED"
+   ]
+  }
+ ]
+}

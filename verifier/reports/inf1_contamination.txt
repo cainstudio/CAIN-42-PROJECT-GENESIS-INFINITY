@@ -1,0 +1,17 @@
+INTEGRITY PASS  file:inf1/heldout_tasks.py                                   
+SCIENCE   PASS  contam-scope:INF1-heldout-v-all-dev                          50 development tasks v 12 held-out tasks
+SCIENCE   PASS  contam:INF1-heldout-v-all-dev:inf_h01_winsum_range           same code: none; same behaviour on 400 probes: none
+SCIENCE   PASS  contam:INF1-heldout-v-all-dev:inf_h02_max_abs_step           same code: none; same behaviour on 400 probes: none
+SCIENCE   PASS  contam:INF1-heldout-v-all-dev:inf_h03_new_highs              same code: none; same behaviour on 400 probes: none
+SCIENCE   PASS  contam:INF1-heldout-v-all-dev:inf_h04_longest_pos_run        same code: none; same behaviour on 400 probes: none
+SCIENCE   PASS  contam:INF1-heldout-v-all-dev:inf_h05_lastmax_minus_firstmax same code: none; same behaviour on 400 probes: none
+SCIENCE   PASS  contam:INF1-heldout-v-all-dev:inf_h06_sum_window_spans       same code: none; same behaviour on 400 probes: none
+SCIENCE   PASS  contam:INF1-heldout-v-all-dev:inf_h07_pos_windows            same code: none; same behaviour on 400 probes: none
+SCIENCE   PASS  contam:INF1-heldout-v-all-dev:inf_h08_max_rise               same code: none; same behaviour on 400 probes: none
+SCIENCE   PASS  contam:INF1-heldout-v-all-dev:inf_h09_turning_points         same code: none; same behaviour on 400 probes: none
+SCIENCE   FAIL  contam:INF1-heldout-v-all-dev:inf_h10_cross_up_p             same code: none; same behaviour on 400 probes: ['seq_count_cross_k']
+SCIENCE   PASS  contam:INF1-heldout-v-all-dev:inf_h11_latch_time             same code: none; same behaviour on 400 probes: none
+SCIENCE   PASS  contam:INF1-heldout-v-all-dev:inf_h12_latch_longest          same code: none; same behaviour on 400 probes: none
+
+INTEGRITY: PASS   SCIENCE: FAIL
+Integrity = artifacts unchanged and consistent. It is not evidence that any claim is true.

@@ -1,0 +1,477 @@
+{
+ "manifest": "manifests/so2_manifest.json",
+ "manifest_sha256": "3aa09a767ba961ca000665766658c4ea6ea495eb9bf39846c012261774ba2102",
+ "integrity": "PASS",
+ "science": "FAIL",
+ "errors": false,
+ "checks": [
+  {
+   "section": "INTEGRITY",
+   "check": "sha256sums:CAIN_META_EVOLUTION_2026-12-12/SHA256SUMS.txt",
+   "status": "PASS",
+   "detail": "100 files; "
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "sha256sums:CAIN_META_EVOLUTION_2026-12-12/SHA256SUMS_SO4.txt",
+   "status": "PASS",
+   "detail": "27 files; "
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "merkle-count:CAIN_META_EVOLUTION_2026-12-12/MERKLE.json",
+   "status": "PASS",
+   "detail": "100 v 100"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "merkle-root:CAIN_META_EVOLUTION_2026-12-12/MERKLE.json",
+   "status": "PASS",
+   "detail": "rule hexname, 100 leaves"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "merkle-leaves:CAIN_META_EVOLUTION_2026-12-12/MERKLE_SO4.json",
+   "status": "PASS",
+   "detail": "27 leaves; "
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "merkle-root:CAIN_META_EVOLUTION_2026-12-12/MERKLE_SO4.json",
+   "status": "PASS",
+   "detail": "rule dup-raw, 27 leaves"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "tsa-imprint:CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_PREREGISTRATION.json",
+   "status": "PASS",
+   "detail": "token binds sha256 1710fdda7fe1; genTime 2026-12-12T00:38:14Z"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "tsa-order:RSI_SO2_PREREGISTRATION.json<CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_CONFIRM_A.json",
+   "status": "PASS",
+   "detail": "genTime 2026-12-12T00:38:14Z, generated_at 2026-12-12T00:51:30Z"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "tsa-order:RSI_SO2_PREREGISTRATION.json<CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_CONFIRM_B.json",
+   "status": "PASS",
+   "detail": "genTime 2026-12-12T00:38:14Z, generated_at 2026-12-12T01:04:27Z"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "tsa-frozen_at:CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_PREREGISTRATION.json",
+   "status": "PASS",
+   "detail": "frozen_at 2026-12-12T00:38:14Z, genTime 2026-12-12T00:38:14Z"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "tsa-signature:CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_PREREGISTRATION.json",
+   "status": "PASS",
+   "detail": "openssl ts -verify (optional; depends on local CA store)"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "tsa-imprint:CAIN_META_EVOLUTION_2026-12-12/RSI_SO3_PREREGISTRATION.json",
+   "status": "PASS",
+   "detail": "token binds sha256 0f893cff16af; genTime 2026-12-12T05:02:17Z"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "tsa-order:RSI_SO3_PREREGISTRATION.json<CAIN_META_EVOLUTION_2026-12-12/RSI_SO3_CONFIRM_A.json",
+   "status": "PASS",
+   "detail": "genTime 2026-12-12T05:02:17Z, generated_at 2026-12-12T05:07:20Z"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "tsa-order:RSI_SO3_PREREGISTRATION.json<CAIN_META_EVOLUTION_2026-12-12/RSI_SO3_CONFIRM_B.json",
+   "status": "PASS",
+   "detail": "genTime 2026-12-12T05:02:17Z, generated_at 2026-12-12T05:11:54Z"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "tsa-frozen_at:CAIN_META_EVOLUTION_2026-12-12/RSI_SO3_PREREGISTRATION.json",
+   "status": "PASS",
+   "detail": "frozen_at 2026-12-12T05:02:17Z, genTime 2026-12-12T05:02:17Z"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "tsa-signature:CAIN_META_EVOLUTION_2026-12-12/RSI_SO3_PREREGISTRATION.json",
+   "status": "PASS",
+   "detail": "openssl ts -verify (optional; depends on local CA store)"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "tsa-imprint:CAIN_META_EVOLUTION_2026-12-12/RSI_SO4_PREREGISTRATION.json",
+   "status": "PASS",
+   "detail": "token binds sha256 7d09e7cb6472; genTime 2026-12-12T05:27:37Z"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "tsa-order:RSI_SO4_PREREGISTRATION.json<CAIN_META_EVOLUTION_2026-12-12/RSI_SO4_CONFIRM_A.json",
+   "status": "PASS",
+   "detail": "genTime 2026-12-12T05:27:37Z, generated_at 2026-12-12T05:49:01Z"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "tsa-order:RSI_SO4_PREREGISTRATION.json<CAIN_META_EVOLUTION_2026-12-12/RSI_SO4_CONFIRM_B.json",
+   "status": "PASS",
+   "detail": "genTime 2026-12-12T05:27:37Z, generated_at 2026-12-12T05:59:04Z"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "tsa-frozen_at:CAIN_META_EVOLUTION_2026-12-12/RSI_SO4_PREREGISTRATION.json",
+   "status": "PASS",
+   "detail": "frozen_at 2026-12-12T05:27:37Z, genTime 2026-12-12T05:27:37Z"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "tsa-signature:CAIN_META_EVOLUTION_2026-12-12/RSI_SO4_PREREGISTRATION.json",
+   "status": "PASS",
+   "detail": "openssl ts -verify (optional; depends on local CA store)"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "tsa-imprint:CAIN_META_EVOLUTION_2026-12-12/RSI_SO4_FINAL_PREREGISTRATION.json",
+   "status": "PASS",
+   "detail": "token binds sha256 c7ea9e867436; genTime 2026-12-12T05:34:48Z"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "tsa-order:RSI_SO4_FINAL_PREREGISTRATION.json<CAIN_META_EVOLUTION_2026-12-12/RSI_SO4F_CONFIRM_A.json",
+   "status": "PASS",
+   "detail": "genTime 2026-12-12T05:34:48Z, generated_at 2026-12-12T05:45:49Z"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "tsa-order:RSI_SO4_FINAL_PREREGISTRATION.json<CAIN_META_EVOLUTION_2026-12-12/RSI_SO4F_CONFIRM_B.json",
+   "status": "PASS",
+   "detail": "genTime 2026-12-12T05:34:48Z, generated_at 2026-12-12T05:59:02Z"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "tsa-frozen_at:CAIN_META_EVOLUTION_2026-12-12/RSI_SO4_FINAL_PREREGISTRATION.json",
+   "status": "PASS",
+   "detail": "frozen_at 2026-12-12T05:34:48Z, genTime 2026-12-12T05:34:48Z"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "tsa-signature:CAIN_META_EVOLUTION_2026-12-12/RSI_SO4_FINAL_PREREGISTRATION.json",
+   "status": "PASS",
+   "detail": "openssl ts -verify (optional; depends on local CA store)"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "seeds:CAIN_META_EVOLUTION_2026-12-12/seeds_so2_A.txt",
+   "status": "PASS",
+   "detail": "20 seeds; declared==file True; rows use exactly these True"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "complete-grid:CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_CONFIRM_A.json",
+   "status": "PASS",
+   "detail": "240 rows, 12 arms x 20 seeds, duplicates 0"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "seeds:CAIN_META_EVOLUTION_2026-12-12/seeds_so2_B.txt",
+   "status": "PASS",
+   "detail": "20 seeds; declared==file True; rows use exactly these True"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "complete-grid:CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_CONFIRM_B.json",
+   "status": "PASS",
+   "detail": "240 rows, 12 arms x 20 seeds, duplicates 0"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "seeds:CAIN_META_EVOLUTION_2026-12-12/seeds_so3_A.txt",
+   "status": "PASS",
+   "detail": "12 seeds; declared==file True; rows use exactly these True"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "complete-grid:CAIN_META_EVOLUTION_2026-12-12/RSI_SO3_CONFIRM_A.json",
+   "status": "PASS",
+   "detail": "72 rows, 6 arms x 12 seeds, duplicates 0"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "seeds:CAIN_META_EVOLUTION_2026-12-12/seeds_so3_B.txt",
+   "status": "PASS",
+   "detail": "12 seeds; declared==file True; rows use exactly these True"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "complete-grid:CAIN_META_EVOLUTION_2026-12-12/RSI_SO3_CONFIRM_B.json",
+   "status": "PASS",
+   "detail": "72 rows, 6 arms x 12 seeds, duplicates 0"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "seeds:CAIN_META_EVOLUTION_2026-12-12/seeds_so4_A.txt",
+   "status": "PASS",
+   "detail": "12 seeds; declared==file True; rows use exactly these True"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "complete-grid:CAIN_META_EVOLUTION_2026-12-12/RSI_SO4_CONFIRM_A.json",
+   "status": "PASS",
+   "detail": "84 rows, 7 arms x 12 seeds, duplicates 0"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "seeds:CAIN_META_EVOLUTION_2026-12-12/seeds_so4_B.txt",
+   "status": "PASS",
+   "detail": "12 seeds; declared==file True; rows use exactly these True"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "complete-grid:CAIN_META_EVOLUTION_2026-12-12/RSI_SO4_CONFIRM_B.json",
+   "status": "PASS",
+   "detail": "84 rows, 7 arms x 12 seeds, duplicates 0"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "seeds:CAIN_META_EVOLUTION_2026-12-12/seeds_so4f_A.txt",
+   "status": "PASS",
+   "detail": "20 seeds; declared==file True; rows use exactly these True"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "complete-grid:CAIN_META_EVOLUTION_2026-12-12/RSI_SO4F_CONFIRM_A.json",
+   "status": "PASS",
+   "detail": "100 rows, 5 arms x 20 seeds, duplicates 0"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "seeds:CAIN_META_EVOLUTION_2026-12-12/seeds_so4f_B.txt",
+   "status": "PASS",
+   "detail": "20 seeds; declared==file True; rows use exactly these True"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "complete-grid:CAIN_META_EVOLUTION_2026-12-12/RSI_SO4F_CONFIRM_B.json",
+   "status": "PASS",
+   "detail": "100 rows, 5 arms x 20 seeds, duplicates 0"
+  },
+  {
+   "section": "INTEGRITY",
+   "check": "status:CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_REPORT.md:AGI: NOT ESTABLISHED",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "section": "SCIENCE",
+   "check": "claim:SO2-P1-A",
+   "status": "PASS",
+   "detail": "n=20 mean +0.2318 CI [0.1916, 0.2720] p=2.3e-10; rule: CI low>0 and mean>=0.05 -> SUPPORTED; published SUPPORTED"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "claim:SO2-P1-B",
+   "status": "PASS",
+   "detail": "n=20 mean +0.2318 CI [0.1941, 0.2696] p=8e-11; rule: CI low>0 and mean>=0.05 -> SUPPORTED; published SUPPORTED"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "claim:SO2-P2-A",
+   "status": "PASS",
+   "detail": "n=20 mean +0.2182 CI [0.1833, 0.2531] p=6e-11; rule: CI low>0 and mean>=0.05 -> SUPPORTED; published SUPPORTED"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "claim:SO2-P2-B",
+   "status": "PASS",
+   "detail": "n=20 mean +0.2318 CI [0.1851, 0.2786] p=2.9e-09; rule: CI low>0 and mean>=0.05 -> SUPPORTED; published SUPPORTED"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "claim:SO2-P3-A",
+   "status": "PASS",
+   "detail": "n=20 mean +0.4364 CI [0.4068, 0.4660] p=0; rule: CI low>0 and mean>=0.1 -> SUPPORTED; published SUPPORTED"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "claim:SO2-P3-B",
+   "status": "PASS",
+   "detail": "n=20 mean +0.4364 CI [0.4009, 0.4718] p=2.2e-16; rule: CI low>0 and mean>=0.1 -> SUPPORTED; published SUPPORTED"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "claim:SO2-P4-A",
+   "status": "PASS",
+   "detail": "n=20 mean +0.4273 CI [0.3932, 0.4614] p=2.2e-16; rule: CI low>0 and mean>=0.1 -> SUPPORTED; published SUPPORTED"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "claim:SO2-P4-B",
+   "status": "PASS",
+   "detail": "n=20 mean +0.4318 CI [0.3956, 0.4680] p=4.4e-16; rule: CI low>0 and mean>=0.1 -> SUPPORTED; published SUPPORTED"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "claim:SO2-S3-A",
+   "status": "PASS",
+   "detail": "n=20 mean -0.0136 CI [-0.0453, 0.0181] p=0.38; rule: CI low>0 and mean>=0.0 -> NOT SUPPORTED; published NOT SUPPORTED"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "claim:SO2-S3-B",
+   "status": "PASS",
+   "detail": "n=20 mean +0.0091 CI [-0.0385, 0.0567] p=0.69; rule: CI low>0 and mean>=0.0 -> NOT SUPPORTED; published NOT SUPPORTED"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "claim:SO2-S4-A",
+   "status": "PASS",
+   "detail": "n=20 mean -0.0136 CI [-0.0453, 0.0181] p=0.38; rule: CI low>0 and mean>=0.0 -> NOT SUPPORTED; published NOT SUPPORTED"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "claim:SO2-S4-B",
+   "status": "PASS",
+   "detail": "n=20 mean +0.0091 CI [-0.0385, 0.0567] p=0.69; rule: CI low>0 and mean>=0.0 -> NOT SUPPORTED; published NOT SUPPORTED"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "claim:SO2-P5-A",
+   "status": "PASS",
+   "detail": "n=20 mean +0.1818 CI [0.1050, 0.2587] p=8.9e-05; rule: CI low>0 and mean>=0.1 -> SUPPORTED; published SUPPORTED"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "claim:SO2-P5-B",
+   "status": "PASS",
+   "detail": "n=20 mean +0.2227 CI [0.1360, 0.3095] p=3.5e-05; rule: CI low>0 and mean>=0.1 -> SUPPORTED; published SUPPORTED"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "claim:SO3-ADAPTIVE-v-1-A",
+   "status": "PASS",
+   "detail": "n=12 mean -0.0076 CI [-0.0242, 0.0091] p=0.34; rule: CI low>0 and mean>=0.03 -> NOT SUPPORTED; published NOT SUPPORTED"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "claim:SO3-ADAPTIVE-v-2-A",
+   "status": "PASS",
+   "detail": "n=12 mean +0.0000 CI [0.0000, 0.0000] p=1; rule: CI low>0 and mean>=0.03 -> NOT SUPPORTED; published NOT SUPPORTED"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "claim:SO3-ADAPTIVE-v-3-A",
+   "status": "PASS",
+   "detail": "n=12 mean -0.0076 CI [-0.0242, 0.0091] p=0.34; rule: CI low>0 and mean>=0.03 -> NOT SUPPORTED; published NOT SUPPORTED"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "claim:SO3-ADAPTIVE-v-1-B",
+   "status": "PASS",
+   "detail": "n=12 mean -0.0076 CI [-0.0242, 0.0091] p=0.34; rule: CI low>0 and mean>=0.03 -> NOT SUPPORTED; published NOT SUPPORTED"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "claim:SO3-ADAPTIVE-v-2-B",
+   "status": "PASS",
+   "detail": "n=12 mean -0.0152 CI [-0.0376, 0.0073] p=0.17; rule: CI low>0 and mean>=0.03 -> NOT SUPPORTED; published NOT SUPPORTED"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "claim:SO3-ADAPTIVE-v-3-B",
+   "status": "PASS",
+   "detail": "n=12 mean +0.0000 CI [0.0000, 0.0000] p=1; rule: CI low>0 and mean>=0.03 -> NOT SUPPORTED; published NOT SUPPORTED"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "holm:SO2-A",
+   "status": "INFO",
+   "detail": "SO2-P1-A p_holm=9.3e-10, SO2-P2-A p_holm=3e-10, SO2-P3-A p_holm=0, SO2-P4-A p_holm=1.3e-15, SO2-S3-A p_holm=0.76, SO2-S4-A p_holm=0.76, SO2-P5-A p_holm=0.00027"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "holm:SO2-B",
+   "status": "INFO",
+   "detail": "SO2-P1-B p_holm=4e-10, SO2-P2-B p_holm=1.2e-08, SO2-P3-B p_holm=1.6e-15, SO2-P4-B p_holm=2.7e-15, SO2-S3-B p_holm=1, SO2-S4-B p_holm=1, SO2-P5-B p_holm=0.0001"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "holm:SO3-A",
+   "status": "INFO",
+   "detail": "SO3-ADAPTIVE-v-1-A p_holm=1, SO3-ADAPTIVE-v-2-A p_holm=1, SO3-ADAPTIVE-v-3-A p_holm=1"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "holm:SO3-B",
+   "status": "INFO",
+   "detail": "SO3-ADAPTIVE-v-1-B p_holm=0.68, SO3-ADAPTIVE-v-2-B p_holm=0.5, SO3-ADAPTIVE-v-3-B p_holm=1"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "compute:SO2-total_ops-A",
+   "status": "PASS",
+   "detail": "12 arms: mean of per-seed total_ops equals published summary"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "compute-sane:SO2-total_ops-A",
+   "status": "PASS",
+   "detail": "0 bad values"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "compute:SO2-total_ops-B",
+   "status": "PASS",
+   "detail": "12 arms: mean of per-seed total_ops equals published summary"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "compute-sane:SO2-total_ops-B",
+   "status": "PASS",
+   "detail": "0 bad values"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "contam-scope:SO2-heldout-v-dev",
+   "status": "PASS",
+   "detail": "3 development tasks v 6 held-out tasks"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "contam:SO2-heldout-v-dev:nb_arith_clipped",
+   "status": "PASS",
+   "detail": "same code: none; same behaviour on 300 probes: none"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "contam:SO2-heldout-v-dev:nb_arith_poly_dd",
+   "status": "PASS",
+   "detail": "same code: none; same behaviour on 300 probes: none"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "contam:SO2-heldout-v-dev:nb_seg_regime",
+   "status": "FAIL",
+   "detail": "same code: ['nb_dev_regime']; same behaviour on 300 probes: ['nb_dev_regime']"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "contam:SO2-heldout-v-dev:nb_state_dd_duration",
+   "status": "PASS",
+   "detail": "same code: none; same behaviour on 300 probes: none"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "contam:SO2-heldout-v-dev:nb_window_kth",
+   "status": "FAIL",
+   "detail": "same code: ['nb_dev_window_kth']; same behaviour on 300 probes: ['nb_dev_window_kth']"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "contam:SO2-heldout-v-dev:nb_window_span",
+   "status": "FAIL",
+   "detail": "same code: ['nb_dev_window_span']; same behaviour on 300 probes: ['nb_dev_window_span']"
+  }
+ ]
+}

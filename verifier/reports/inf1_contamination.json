@@ -1,0 +1,93 @@
+{
+ "manifest": "manifests/inf1_contamination.json",
+ "manifest_sha256": "f991b5303f157162025061f0041ec61f1d7ef8df5ad6711df2dc092a96a963fa",
+ "integrity": "PASS",
+ "science": "FAIL",
+ "errors": false,
+ "checks": [
+  {
+   "section": "INTEGRITY",
+   "check": "file:inf1/heldout_tasks.py",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "section": "SCIENCE",
+   "check": "contam-scope:INF1-heldout-v-all-dev",
+   "status": "PASS",
+   "detail": "50 development tasks v 12 held-out tasks"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "contam:INF1-heldout-v-all-dev:inf_h01_winsum_range",
+   "status": "PASS",
+   "detail": "same code: none; same behaviour on 400 probes: none"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "contam:INF1-heldout-v-all-dev:inf_h02_max_abs_step",
+   "status": "PASS",
+   "detail": "same code: none; same behaviour on 400 probes: none"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "contam:INF1-heldout-v-all-dev:inf_h03_new_highs",
+   "status": "PASS",
+   "detail": "same code: none; same behaviour on 400 probes: none"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "contam:INF1-heldout-v-all-dev:inf_h04_longest_pos_run",
+   "status": "PASS",
+   "detail": "same code: none; same behaviour on 400 probes: none"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "contam:INF1-heldout-v-all-dev:inf_h05_lastmax_minus_firstmax",
+   "status": "PASS",
+   "detail": "same code: none; same behaviour on 400 probes: none"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "contam:INF1-heldout-v-all-dev:inf_h06_sum_window_spans",
+   "status": "PASS",
+   "detail": "same code: none; same behaviour on 400 probes: none"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "contam:INF1-heldout-v-all-dev:inf_h07_pos_windows",
+   "status": "PASS",
+   "detail": "same code: none; same behaviour on 400 probes: none"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "contam:INF1-heldout-v-all-dev:inf_h08_max_rise",
+   "status": "PASS",
+   "detail": "same code: none; same behaviour on 400 probes: none"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "contam:INF1-heldout-v-all-dev:inf_h09_turning_points",
+   "status": "PASS",
+   "detail": "same code: none; same behaviour on 400 probes: none"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "contam:INF1-heldout-v-all-dev:inf_h10_cross_up_p",
+   "status": "FAIL",
+   "detail": "same code: none; same behaviour on 400 probes: ['seq_count_cross_k']"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "contam:INF1-heldout-v-all-dev:inf_h11_latch_time",
+   "status": "PASS",
+   "detail": "same code: none; same behaviour on 400 probes: none"
+  },
+  {
+   "section": "SCIENCE",
+   "check": "contam:INF1-heldout-v-all-dev:inf_h12_latch_longest",
+   "status": "PASS",
+   "detail": "same code: none; same behaviour on 400 probes: none"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+INTEGRITY PASS  sha256sums:CAIN_META_EVOLUTION_2026-12-12/SHA256SUMS.txt               100 files; 
+INTEGRITY PASS  sha256sums:CAIN_META_EVOLUTION_2026-12-12/SHA256SUMS_SO4.txt           27 files; 
+INTEGRITY PASS  merkle-count:CAIN_META_EVOLUTION_2026-12-12/MERKLE.json                100 v 100
+INTEGRITY PASS  merkle-root:CAIN_META_EVOLUTION_2026-12-12/MERKLE.json                 rule hexname, 100 leaves
+INTEGRITY PASS  merkle-leaves:CAIN_META_EVOLUTION_2026-12-12/MERKLE_SO4.json           27 leaves; 
+INTEGRITY PASS  merkle-root:CAIN_META_EVOLUTION_2026-12-12/MERKLE_SO4.json             rule dup-raw, 27 leaves
+INTEGRITY PASS  tsa-imprint:CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_PREREGISTRATION.json token binds sha256 1710fdda7fe1; genTime 2026-12-12T00:38:14Z
+INTEGRITY PASS  tsa-order:RSI_SO2_PREREGISTRATION.json<CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_CONFIRM_A.json genTime 2026-12-12T00:38:14Z, generated_at 2026-12-12T00:51:30Z
+INTEGRITY PASS  tsa-order:RSI_SO2_PREREGISTRATION.json<CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_CONFIRM_B.json genTime 2026-12-12T00:38:14Z, generated_at 2026-12-12T01:04:27Z
+INTEGRITY PASS  tsa-frozen_at:CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_PREREGISTRATION.json frozen_at 2026-12-12T00:38:14Z, genTime 2026-12-12T00:38:14Z
+INTEGRITY PASS  tsa-signature:CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_PREREGISTRATION.json openssl ts -verify (optional; depends on local CA store)
+INTEGRITY PASS  tsa-imprint:CAIN_META_EVOLUTION_2026-12-12/RSI_SO3_PREREGISTRATION.json token binds sha256 0f893cff16af; genTime 2026-12-12T05:02:17Z
+INTEGRITY PASS  tsa-order:RSI_SO3_PREREGISTRATION.json<CAIN_META_EVOLUTION_2026-12-12/RSI_SO3_CONFIRM_A.json genTime 2026-12-12T05:02:17Z, generated_at 2026-12-12T05:07:20Z
+INTEGRITY PASS  tsa-order:RSI_SO3_PREREGISTRATION.json<CAIN_META_EVOLUTION_2026-12-12/RSI_SO3_CONFIRM_B.json genTime 2026-12-12T05:02:17Z, generated_at 2026-12-12T05:11:54Z
+INTEGRITY PASS  tsa-frozen_at:CAIN_META_EVOLUTION_2026-12-12/RSI_SO3_PREREGISTRATION.json frozen_at 2026-12-12T05:02:17Z, genTime 2026-12-12T05:02:17Z
+INTEGRITY PASS  tsa-signature:CAIN_META_EVOLUTION_2026-12-12/RSI_SO3_PREREGISTRATION.json openssl ts -verify (optional; depends on local CA store)
+INTEGRITY PASS  tsa-imprint:CAIN_META_EVOLUTION_2026-12-12/RSI_SO4_PREREGISTRATION.json token binds sha256 7d09e7cb6472; genTime 2026-12-12T05:27:37Z
+INTEGRITY PASS  tsa-order:RSI_SO4_PREREGISTRATION.json<CAIN_META_EVOLUTION_2026-12-12/RSI_SO4_CONFIRM_A.json genTime 2026-12-12T05:27:37Z, generated_at 2026-12-12T05:49:01Z
+INTEGRITY PASS  tsa-order:RSI_SO4_PREREGISTRATION.json<CAIN_META_EVOLUTION_2026-12-12/RSI_SO4_CONFIRM_B.json genTime 2026-12-12T05:27:37Z, generated_at 2026-12-12T05:59:04Z
+INTEGRITY PASS  tsa-frozen_at:CAIN_META_EVOLUTION_2026-12-12/RSI_SO4_PREREGISTRATION.json frozen_at 2026-12-12T05:27:37Z, genTime 2026-12-12T05:27:37Z
+INTEGRITY PASS  tsa-signature:CAIN_META_EVOLUTION_2026-12-12/RSI_SO4_PREREGISTRATION.json openssl ts -verify (optional; depends on local CA store)
+INTEGRITY PASS  tsa-imprint:CAIN_META_EVOLUTION_2026-12-12/RSI_SO4_FINAL_PREREGISTRATION.json token binds sha256 c7ea9e867436; genTime 2026-12-12T05:34:48Z
+INTEGRITY PASS  tsa-order:RSI_SO4_FINAL_PREREGISTRATION.json<CAIN_META_EVOLUTION_2026-12-12/RSI_SO4F_CONFIRM_A.json genTime 2026-12-12T05:34:48Z, generated_at 2026-12-12T05:45:49Z
+INTEGRITY PASS  tsa-order:RSI_SO4_FINAL_PREREGISTRATION.json<CAIN_META_EVOLUTION_2026-12-12/RSI_SO4F_CONFIRM_B.json genTime 2026-12-12T05:34:48Z, generated_at 2026-12-12T05:59:02Z
+INTEGRITY PASS  tsa-frozen_at:CAIN_META_EVOLUTION_2026-12-12/RSI_SO4_FINAL_PREREGISTRATION.json frozen_at 2026-12-12T05:34:48Z, genTime 2026-12-12T05:34:48Z
+INTEGRITY PASS  tsa-signature:CAIN_META_EVOLUTION_2026-12-12/RSI_SO4_FINAL_PREREGISTRATION.json openssl ts -verify (optional; depends on local CA store)
+INTEGRITY PASS  seeds:CAIN_META_EVOLUTION_2026-12-12/seeds_so2_A.txt                   20 seeds; declared==file True; rows use exactly these True
+INTEGRITY PASS  complete-grid:CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_CONFIRM_A.json    240 rows, 12 arms x 20 seeds, duplicates 0
+INTEGRITY PASS  seeds:CAIN_META_EVOLUTION_2026-12-12/seeds_so2_B.txt                   20 seeds; declared==file True; rows use exactly these True
+INTEGRITY PASS  complete-grid:CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_CONFIRM_B.json    240 rows, 12 arms x 20 seeds, duplicates 0
+INTEGRITY PASS  seeds:CAIN_META_EVOLUTION_2026-12-12/seeds_so3_A.txt                   12 seeds; declared==file True; rows use exactly these True
+INTEGRITY PASS  complete-grid:CAIN_META_EVOLUTION_2026-12-12/RSI_SO3_CONFIRM_A.json    72 rows, 6 arms x 12 seeds, duplicates 0
+INTEGRITY PASS  seeds:CAIN_META_EVOLUTION_2026-12-12/seeds_so3_B.txt                   12 seeds; declared==file True; rows use exactly these True
+INTEGRITY PASS  complete-grid:CAIN_META_EVOLUTION_2026-12-12/RSI_SO3_CONFIRM_B.json    72 rows, 6 arms x 12 seeds, duplicates 0
+INTEGRITY PASS  seeds:CAIN_META_EVOLUTION_2026-12-12/seeds_so4_A.txt                   12 seeds; declared==file True; rows use exactly these True
+INTEGRITY PASS  complete-grid:CAIN_META_EVOLUTION_2026-12-12/RSI_SO4_CONFIRM_A.json    84 rows, 7 arms x 12 seeds, duplicates 0
+INTEGRITY PASS  seeds:CAIN_META_EVOLUTION_2026-12-12/seeds_so4_B.txt                   12 seeds; declared==file True; rows use exactly these True
+INTEGRITY PASS  complete-grid:CAIN_META_EVOLUTION_2026-12-12/RSI_SO4_CONFIRM_B.json    84 rows, 7 arms x 12 seeds, duplicates 0
+INTEGRITY PASS  seeds:CAIN_META_EVOLUTION_2026-12-12/seeds_so4f_A.txt                  20 seeds; declared==file True; rows use exactly these True
+INTEGRITY PASS  complete-grid:CAIN_META_EVOLUTION_2026-12-12/RSI_SO4F_CONFIRM_A.json   100 rows, 5 arms x 20 seeds, duplicates 0
+INTEGRITY PASS  seeds:CAIN_META_EVOLUTION_2026-12-12/seeds_so4f_B.txt                  20 seeds; declared==file True; rows use exactly these True
+INTEGRITY PASS  complete-grid:CAIN_META_EVOLUTION_2026-12-12/RSI_SO4F_CONFIRM_B.json   100 rows, 5 arms x 20 seeds, duplicates 0
+INTEGRITY PASS  status:CAIN_META_EVOLUTION_2026-12-12/RSI_SO2_REPORT.md:AGI: NOT ESTABLISHED 
+SCIENCE   PASS  claim:SO2-P1-A                                                         n=20 mean +0.2318 CI [0.1916, 0.2720] p=2.3e-10; rule: CI low>0 and mean>=0.05 -> SUPPORTED; published SUPPORTED
+SCIENCE   PASS  claim:SO2-P1-B                                                         n=20 mean +0.2318 CI [0.1941, 0.2696] p=8e-11; rule: CI low>0 and mean>=0.05 -> SUPPORTED; published SUPPORTED
+SCIENCE   PASS  claim:SO2-P2-A                                                         n=20 mean +0.2182 CI [0.1833, 0.2531] p=6e-11; rule: CI low>0 and mean>=0.05 -> SUPPORTED; published SUPPORTED
+SCIENCE   PASS  claim:SO2-P2-B                                                         n=20 mean +0.2318 CI [0.1851, 0.2786] p=2.9e-09; rule: CI low>0 and mean>=0.05 -> SUPPORTED; published SUPPORTED
+SCIENCE   PASS  claim:SO2-P3-A                                                         n=20 mean +0.4364 CI [0.4068, 0.4660] p=0; rule: CI low>0 and mean>=0.1 -> SUPPORTED; published SUPPORTED
+SCIENCE   PASS  claim:SO2-P3-B                                                         n=20 mean +0.4364 CI [0.4009, 0.4718] p=2.2e-16; rule: CI low>0 and mean>=0.1 -> SUPPORTED; published SUPPORTED
+SCIENCE   PASS  claim:SO2-P4-A                                                         n=20 mean +0.4273 CI [0.3932, 0.4614] p=2.2e-16; rule: CI low>0 and mean>=0.1 -> SUPPORTED; published SUPPORTED
+SCIENCE   PASS  claim:SO2-P4-B                                                         n=20 mean +0.4318 CI [0.3956, 0.4680] p=4.4e-16; rule: CI low>0 and mean>=0.1 -> SUPPORTED; published SUPPORTED
+SCIENCE   PASS  claim:SO2-S3-A                                                         n=20 mean -0.0136 CI [-0.0453, 0.0181] p=0.38; rule: CI low>0 and mean>=0.0 -> NOT SUPPORTED; published NOT SUPPORTED
+SCIENCE   PASS  claim:SO2-S3-B                                                         n=20 mean +0.0091 CI [-0.0385, 0.0567] p=0.69; rule: CI low>0 and mean>=0.0 -> NOT SUPPORTED; published NOT SUPPORTED
+SCIENCE   PASS  claim:SO2-S4-A                                                         n=20 mean -0.0136 CI [-0.0453, 0.0181] p=0.38; rule: CI low>0 and mean>=0.0 -> NOT SUPPORTED; published NOT SUPPORTED
+SCIENCE   PASS  claim:SO2-S4-B                                                         n=20 mean +0.0091 CI [-0.0385, 0.0567] p=0.69; rule: CI low>0 and mean>=0.0 -> NOT SUPPORTED; published NOT SUPPORTED
+SCIENCE   PASS  claim:SO2-P5-A                                                         n=20 mean +0.1818 CI [0.1050, 0.2587] p=8.9e-05; rule: CI low>0 and mean>=0.1 -> SUPPORTED; published SUPPORTED
+SCIENCE   PASS  claim:SO2-P5-B                                                         n=20 mean +0.2227 CI [0.1360, 0.3095] p=3.5e-05; rule: CI low>0 and mean>=0.1 -> SUPPORTED; published SUPPORTED
+SCIENCE   PASS  claim:SO3-ADAPTIVE-v-1-A                                               n=12 mean -0.0076 CI [-0.0242, 0.0091] p=0.34; rule: CI low>0 and mean>=0.03 -> NOT SUPPORTED; published NOT SUPPORTED
+SCIENCE   PASS  claim:SO3-ADAPTIVE-v-2-A                                               n=12 mean +0.0000 CI [0.0000, 0.0000] p=1; rule: CI low>0 and mean>=0.03 -> NOT SUPPORTED; published NOT SUPPORTED
+SCIENCE   PASS  claim:SO3-ADAPTIVE-v-3-A                                               n=12 mean -0.0076 CI [-0.0242, 0.0091] p=0.34; rule: CI low>0 and mean>=0.03 -> NOT SUPPORTED; published NOT SUPPORTED
+SCIENCE   PASS  claim:SO3-ADAPTIVE-v-1-B                                               n=12 mean -0.0076 CI [-0.0242, 0.0091] p=0.34; rule: CI low>0 and mean>=0.03 -> NOT SUPPORTED; published NOT SUPPORTED
+SCIENCE   PASS  claim:SO3-ADAPTIVE-v-2-B                                               n=12 mean -0.0152 CI [-0.0376, 0.0073] p=0.17; rule: CI low>0 and mean>=0.03 -> NOT SUPPORTED; published NOT SUPPORTED
+SCIENCE   PASS  claim:SO3-ADAPTIVE-v-3-B                                               n=12 mean +0.0000 CI [0.0000, 0.0000] p=1; rule: CI low>0 and mean>=0.03 -> NOT SUPPORTED; published NOT SUPPORTED
+SCIENCE   INFO  holm:SO2-A                                                             SO2-P1-A p_holm=9.3e-10, SO2-P2-A p_holm=3e-10, SO2-P3-A p_holm=0, SO2-P4-A p_holm=1.3e-15, SO2-S3-A p_holm=0.76, SO2-S4-A p_holm=0.76, SO2-P5-A p_holm=0.00027
+SCIENCE   INFO  holm:SO2-B                                                             SO2-P1-B p_holm=4e-10, SO2-P2-B p_holm=1.2e-08, SO2-P3-B p_holm=1.6e-15, SO2-P4-B p_holm=2.7e-15, SO2-S3-B p_holm=1, SO2-S4-B p_holm=1, SO2-P5-B p_holm=0.0001
+SCIENCE   INFO  holm:SO3-A                                                             SO3-ADAPTIVE-v-1-A p_holm=1, SO3-ADAPTIVE-v-2-A p_holm=1, SO3-ADAPTIVE-v-3-A p_holm=1
+SCIENCE   INFO  holm:SO3-B                                                             SO3-ADAPTIVE-v-1-B p_holm=0.68, SO3-ADAPTIVE-v-2-B p_holm=0.5, SO3-ADAPTIVE-v-3-B p_holm=1
+SCIENCE   PASS  compute:SO2-total_ops-A                                                12 arms: mean of per-seed total_ops equals published summary
+SCIENCE   PASS  compute-sane:SO2-total_ops-A                                           0 bad values
+SCIENCE   PASS  compute:SO2-total_ops-B                                                12 arms: mean of per-seed total_ops equals published summary
+SCIENCE   PASS  compute-sane:SO2-total_ops-B                                           0 bad values
+SCIENCE   PASS  contam-scope:SO2-heldout-v-dev                                         3 development tasks v 6 held-out tasks
+SCIENCE   PASS  contam:SO2-heldout-v-dev:nb_arith_clipped                              same code: none; same behaviour on 300 probes: none
+SCIENCE   PASS  contam:SO2-heldout-v-dev:nb_arith_poly_dd                              same code: none; same behaviour on 300 probes: none
+SCIENCE   FAIL  contam:SO2-heldout-v-dev:nb_seg_regime                                 same code: ['nb_dev_regime']; same behaviour on 300 probes: ['nb_dev_regime']
+SCIENCE   PASS  contam:SO2-heldout-v-dev:nb_state_dd_duration                          same code: none; same behaviour on 300 probes: none
+SCIENCE   FAIL  contam:SO2-heldout-v-dev:nb_window_kth                                 same code: ['nb_dev_window_kth']; same behaviour on 300 probes: ['nb_dev_window_kth']
+SCIENCE   FAIL  contam:SO2-heldout-v-dev:nb_window_span                                same code: ['nb_dev_window_span']; same behaviour on 300 probes: ['nb_dev_window_span']
+
+INTEGRITY: PASS   SCIENCE: FAIL
+Integrity = artifacts unchanged and consistent. It is not evidence that any claim is true.
