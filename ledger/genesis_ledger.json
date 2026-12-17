@@ -1651,31 +1651,38 @@
  },
  "gates": {
   "GATE_0": {
-   "status": "PARTIAL",
+   "status": "PASS",
    "evidence": [
-    "verifier/reports/so2.txt"
+    "verifier/reports/so2.txt",
+    "baseline/rerun/RERUN_SO2_CONFIRM_A.json"
    ],
-   "limits": "re-scoring exact; code re-execution pending; public package misses cain.ksr81r and cain.rsi42"
+   "limits": "internal: numbers re-scored exactly and code re-executed (240/240 arm-seed pairs identical, 17 Dec); the public SO-2 package still lacks cain.ksr81r and cain.rsi42, so outsiders can re-score but not re-execute"
   },
   "GATE_1": {
    "status": "NOT AWARDED",
-   "evidence": [],
-   "limits": "no successor exists yet; GENESIS-INF-1 plan frozen ~13:05 UTC 17 Dec (46911a)"
+   "evidence": [
+    "verifier/reports/inf1.txt"
+   ],
+   "limits": "GENESIS-INF-1 (G1 v G0, 20 drand seeds, 11 unseen functions): NOT MET; scorers A, B and the third path agree (c347053)"
   },
   "GATE_2": {
    "status": "NOT AWARDED",
-   "evidence": [],
-   "limits": "needs a successor that produces more validated improvements than its parent at equal compute"
+   "evidence": [
+    "verifier/reports/inf1.txt"
+   ],
+   "limits": "GENESIS-INF-1 (G1 v G0, 20 drand seeds, 11 unseen functions): NOT MET; scorers A, B and the third path agree (c347053)"
   },
   "GATE_3": {
    "status": "NOT AWARDED",
-   "evidence": [],
-   "limits": "needs GATE_1 and GATE_2 in the same successor"
+   "evidence": [
+    "verifier/reports/inf1.txt"
+   ],
+   "limits": "GENESIS-INF-1 (G1 v G0, 20 drand seeds, 11 unseen functions): NOT MET; scorers A, B and the third path agree (c347053)"
   },
   "GATE_4": {
    "status": "NOT AWARDED",
    "evidence": [],
-   "limits": "needs a second successor"
+   "limits": "needs a second successor that passes; INF-1 G2 did not beat G1 (NOT_COMPOUNDING)"
   },
   "GATE_5": {
    "status": "NOT AWARDED",
@@ -1687,5 +1694,16 @@
    "evidence": [],
    "limits": "needs a separate preregistered higher-order experiment; RSI-SO-3 and RSI-HO-5 were negative"
   }
- }
+ },
+ "gate_updates": [
+  {
+   "at": "2026-12-17T17:45Z",
+   "by": "session b08152",
+   "changes": [
+    "GATE_0 PARTIAL -> PASS (code re-execution 240/240 identical; sha256 6a421778b71491c6c1daa9a2a98ed8a7baa362412a32cccf5195e6ca6f3fd5f3)",
+    "GATE_1-3 limits: GENESIS-INF-1 NOT MET (c347053)"
+   ],
+   "note": "the G0 lineage record keeps its original PARTIAL text: lineage records are append only and hashed"
+  }
+ ]
 }

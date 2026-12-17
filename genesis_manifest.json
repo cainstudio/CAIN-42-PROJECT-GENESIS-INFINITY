@@ -4,7 +4,7 @@
  "files": [
   {
    "path": "ledger/genesis_ledger.json",
-   "sha256": "e305e1779ac9908fbc216428b5e4d2408ccdf1da6ef68bc370e7110341deb13e"
+   "sha256": "78bb14e36d3d027ad7b2de840c13581b77f67e297d7a232e07dbe2f7399cd7fb"
   },
   {
    "path": "ledger/lineage.json",
@@ -12,7 +12,7 @@
   },
   {
    "path": "ledger/build_ledger.py",
-   "sha256": "e46c1354bb462fb17171dbb166a7331d753737344fc7fed0f339ca8dd3a75102"
+   "sha256": "21931a347c85c8b0a539f301718eb8b37585c6cc9c3c2070e1f38405a2927f64"
   },
   {
    "path": "ledger/add_generation.py",

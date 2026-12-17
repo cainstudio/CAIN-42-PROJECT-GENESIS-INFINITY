@@ -103,7 +103,12 @@ def main(hq, report, out):
         ("GATE_3", "needs GATE_1 and GATE_2 in the same successor"), ("GATE_4", "needs a second successor"),
         ("GATE_5", "needs several successive dual-improvement generations"),
         ("GATE_6", "needs a separate preregistered higher-order experiment; RSI-SO-3 and RSI-HO-5 were negative")]}
-    gates["GATE_0"]["status"] = "PARTIAL"; gates["GATE_0"]["evidence"] = ["verifier/reports/so2.txt"]
+    gates["GATE_0"] = {"status": "PASS", "evidence": ["verifier/reports/so2.txt", "baseline/rerun/RERUN_SO2_CONFIRM_A.json"],
+                       "limits": "internal: numbers re-scored exactly and code re-executed (240/240 arm-seed pairs identical, 17 Dec); the public SO-2 package still lacks cain.ksr81r and cain.rsi42, so outsiders can re-score but not re-execute"}
+    for g in ("GATE_1", "GATE_2", "GATE_3"):
+        gates[g] = {"status": "NOT AWARDED", "evidence": ["verifier/reports/inf1.txt"],
+                    "limits": "GENESIS-INF-1 (G1 v G0, 20 drand seeds, 11 unseen functions): NOT MET; scorers A, B and the third path agree (c347053)"}
+    gates["GATE_4"]["limits"] = "needs a second successor that passes; INF-1 G2 did not beat G1 (NOT_COMPOUNDING)"
 
     questions = {
         "1_what_improves_problem_solving": "Reachability of programs within budget (SO-2 hand families, staged search), learned order from own finds (SEQREC-1, ONJOB-1, SCI-1). See effects with order=first and verdict=supported.",
@@ -126,7 +131,9 @@ def main(hq, report, out):
     json.dump(led, open(out, "w"), indent=1, ensure_ascii=False)
     lin = {"schema": "genesis-inf.lineage.v1", "rule": "generation_id = sha256 of the canonical JSON record without generation_id; append only",
            "generations": [g0]}
-    json.dump(lin, open(os.path.join(os.path.dirname(out), "lineage.json"), "w"), indent=1, ensure_ascii=False)
+    lp = os.path.join(os.path.dirname(out), "lineage.json")
+    if not os.path.exists(lp):  # append only: never overwrite an existing lineage (later generations are added by add_generation.py)
+        json.dump(lin, open(lp, "w"), indent=1, ensure_ascii=False)
     print("ledger: %d studies, %d effects, %d historical rows; lineage G0 %s" % (len(studies), len(effects), len(R["rows"]), g0["generation_id"][:12]))
 
 if __name__ == "__main__":
