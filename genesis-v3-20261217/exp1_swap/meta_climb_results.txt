@@ -1,0 +1,20 @@
+META-CLIMB  N=6 KD=12 KE=40 B=1000 STEPS=30
+AGI: NOT ESTABLISHED  RSI: EXPERIMENTAL  LEVEL E: NOT ESTABLISHED
+parent (I0) = best(0.00) tweak1(0.50) eval(0.50) replace(0.00) | keep 2, caution 0.00
+seed 0: parent=54.94 meta=55.59 rand=54.94 parent2xbudget=56.16  (meta-parent=0.65)
+seed 1: parent=56.53 meta=56.53 rand=56.53 parent2xbudget=56.90  (meta-parent=0.00)
+seed 2: parent=54.47 meta=50.41 rand=54.47 parent2xbudget=55.74  (meta-parent=-4.06)
+seed 3: parent=54.01 meta=55.39 rand=54.01 parent2xbudget=54.99  (meta-parent=1.38)
+seed 4: parent=57.05 meta=56.95 rand=57.05 parent2xbudget=59.52  (meta-parent=-0.10)
+seed 5: parent=56.10 meta=57.42 rand=56.10 parent2xbudget=57.18  (meta-parent=1.31)
+
+=== PAIRED DELTAS on PROTECTED domains (common random numbers) ===
+meta-successor - parent      n=6 mean=-0.136 ci=[-1.800,+1.007] p_sign=0.938
+random-successor - parent    n=6 mean=+0.000 ci=[+0.000,+0.000] p_sign=1.000
+parent(2x budget) - parent   n=6 mean=+1.229 ci=[+0.758,+1.780] p_sign=0.031
+
+protected-regression share: meta=2/6 random=0/6
+
+META COST: 30 steps x 12 dev-worlds x 1000 trials = 360000 practice trials per successor (vs parent 0).
+elapsed_s=0.0
+AGI: NOT ESTABLISHED  RSI: EXPERIMENTAL  LEVEL E: NOT ESTABLISHED
