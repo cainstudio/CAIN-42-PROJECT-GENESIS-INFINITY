@@ -1,0 +1,81 @@
+{
+  "schema": "cain42.rsi_claims_registry.v1",
+  "generated_at": "2026-12-17T16:30:00Z",
+  "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · independent external replications: 0",
+  "verification_basis": "Verified by direct inspection of repos, source, raw JSON, and executed tests on the CAIN-42 server, 17 Dec 2026. Not an external replication.",
+  "claims": [
+    {
+      "id": "CLAIM-STREAM-V2-HUMAN",
+      "claim": "Stream V2 solves 97.89% vs 82.89% human-designed baseline (+0.1500) at 0.673x compute, 0 false positives.",
+      "repo": "cainstudio/cain42-hda1-stream-v2-rsi-evidence",
+      "evidence": "CAIN_COMPUTE_MATCHED_COMPARISONS.json (confirmatory, 30 seeds): STREAM_V2_FULL_M3=0.978889, HUMAN_M3=0.828889, ops 14791/21985=0.6728, fp=0",
+      "status": "VERIFIED (first-order, internal KSR-81R micro-IR benchmark)",
+      "not_established": "recursive self-improvement; generalization beyond internal benchmark; 0 external replications"
+    },
+    {
+      "id": "CLAIM-KSR81R-ENGINE",
+      "claim": "KSR-81R micro-IR engine is independently reproducible.",
+      "repo": "cainstudio/cain-43-independent-reproduction",
+      "evidence": "1 signed external reproduction (Darla Brown, Ed25519, 11/11 verification).",
+      "status": "VERIFIED (engine reproduction)",
+      "not_established": "RSI hypothesis. The reproduction shows NO gain from recursion at equal compute."
+    },
+    {
+      "id": "CLAIM-RSI-SO-2-INVENTION",
+      "claim": "RSI-SO-2 'invented' capabilities explain its held-out gain.",
+      "repo": "cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY",
+      "evidence": "GENESIS_BASELINE_001: 2/3 'invented' capabilities already expressible in frozen V0; gain sits on 3 same-function tasks.",
+      "status": "NOT ESTABLISHED (search prior + same-function leakage, not novel invention)"
+    },
+    {
+      "id": "CLAIM-SWAP-LEARNED-PRIOR",
+      "claim": "A learned prior improves the improver (Level 1).",
+      "repo": "cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY (improver-swap-test)",
+      "evidence": "swap_score.py: D1 +0.0864 (below 1/11), D2 = 0.0 (shuffled == learned), D3 fail, E pass (efficiency).",
+      "status": "NOT ESTABLISHED (content-independent reordering, not improvement of the machinery)"
+    },
+    {
+      "id": "CLAIM-IMPROVER-SELF-IMPROVE",
+      "claim": "An improver that modifies itself becomes a better improver (IMPROVER-1/2).",
+      "repo": "cainstudio/cain42-improver-1-self-improvement-test",
+      "evidence": "IMPROVER-2 null; meta-eval noise + representation saturation measured.",
+      "status": "NOT ESTABLISHED (null)"
+    },
+    {
+      "id": "CLAIM-GENERATIONAL-COMPOUNDING",
+      "claim": "Generations compound (Superorganism V6/V7).",
+      "repo": "cainstudio/cain42-superorganism-v6/v7",
+      "evidence": "V7: honest G4/G5 plateau disclosed; development studies only.",
+      "status": "NOT ESTABLISHED (plateau, not compounding; internal dev studies)"
+    },
+    {
+      "id": "CLAIM-INHERITANCE",
+      "claim": "Knowledge inheritance pays off.",
+      "repo": "cainstudio/cain42-cie-1-inheritance-study",
+      "evidence": "+12.9 points in a stable world; harm after a full change; 9/13 tests.",
+      "status": "PARTIALLY SUPPORTED (stable-world only)"
+    },
+    {
+      "id": "CLAIM-EVALUATOR-FIDELITY",
+      "claim": "Optimization can exploit a visible scorer.",
+      "repo": "cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY (exp3-evaluator-fidelity)",
+      "evidence": "visible +0.256 / vulnerable +1.494 inflation, 100% reward-hacking; protected/frozen = 0.",
+      "status": "VERIFIED (controlled demonstration); production gate not attacked"
+    },
+    {
+      "id": "CLAIM-SELFMOD-1",
+      "claim": "Structural self-modification produces a better improver.",
+      "repo": "cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY (selfmod/)",
+      "evidence": "No heldout.jsonl produced (IDS/SPECS crash fixed; re-runs died).",
+      "status": "NOT YET EXECUTED (blocked by execution failures)"
+    },
+    {
+      "id": "CLAIM-EXTERNAL-REVIEW",
+      "claim": "CAIN-42 has external review/replication.",
+      "repo": "cainstudio/cain-42-external-review-ledger",
+      "evidence": "1 paid scoped review (Amanda; independence not established); 1 KSR-81R reproduction (Darla Brown).",
+      "status": "PARTIAL (1 engine reproduction; independence of review not established)"
+    }
+  ],
+  "verdict": "CAIN-42 has a reproducible, first-order micro-IR engine (Stream V2 beats a human-designed baseline on its internal benchmark; KSR-81R independently reproduced but shows no gain from recursion at equal compute). No claim of recursive self-improvement is established: the learned prior is content-independent (D2=0), self-modification is null, generational studies plateau (G4/G5), and 0 independent replications of the RSI hypothesis exist."
+}
