@@ -110,7 +110,7 @@ tot = lambda a: sum(cell[(a, s, t)]["ops"] for s in seeds for t in tasks)
 res["ops_ratio_G1_G0"] = round(tot("G1") / tot("G0"), 4)
 res["ops_rule_ok"] = res["ops_ratio_G1_G0"] <= 1.5
 g1 = I["I1"]["pass"] and res["ops_rule_ok"]
-g2 = M["M1"]["pass"] and M["M2"]["pass"]
+g2 = M["M1"]["pass"] and M["M2"]["pass"] and res["ops_rule_ok"]   # compute rule applies to Gate 1 and Gate 2
 res["gate1_intelligence"] = g1
 res["gate2_improver"] = g2
 res["G1_label"] = "DUAL" if g1 and g2 else ("INTELLIGENCE_ONLY" if g1 else ("IMPROVER_ONLY" if g2 else "NO_IMPROVEMENT"))
@@ -123,6 +123,19 @@ for a, b in (("G2", "G1"), ("G1", "RANDOM_ORDER"), ("G2", "G0")):
     e2, v2 = boot2(g)
     sec[f"{a}-{b}"] = dict(solve=round(e, 4), solve_lower95=round(lower(v), 4), log2ops=round(e2, 4), log2ops_upper95=round(upper(v2), 4))
 res["secondary"] = sec
+# Compounding (secondary, no gate): G2 v G1, unadjusted one-sided p <= 0.05 plus the same point and bound thresholds.
+C = {}
+f = lambda s, t: solved("G2", s, t) - solved("G1", s, t)
+e, v = boot2(f)
+C["I3"] = dict(estimate=round(e, 4), lower95=round(lower(v), 4), p=p_le0(v)); C["I3"]["pass"] = e >= 1 / 11 and lower(v) > 0 and C["I3"]["p"] <= ALPHA
+f = lambda s, t: lops("G2", s, t) - lops("G1", s, t)
+e, v = boot2(f)
+C["M3"] = dict(estimate=round(e, 4), upper95=round(upper(v), 4), p=p_ge0(v)); C["M3"]["pass"] = e <= -1 and upper(v) < 0 and C["M3"]["p"] <= ALPHA
+hb2 = {(("G1" if a_ == "G2" else "G0"), s_): x for (a_, s_), x in hb.items() if a_ in ("G1", "G2")}
+g, v = m2(hb2, seeds)
+C["M4"] = dict(estimate=round(g, 4), lower95_logratio=round(lower(v), 4), p=p_le0(v)); C["M4"]["pass"] = g >= 1.5 and lower(v) > 0 and C["M4"]["p"] <= ALPHA
+C["label"] = "COMPOUNDING" if (C["I3"]["pass"] and C["M3"]["pass"] and C["M4"]["pass"]) else "NOT_COMPOUNDING (plateau or regression on at least one test)"
+res["compounding_G2_v_G1"] = C
 res["per_arm"] = {a: dict(solve=round(st.mean(solved(a, s, t) for s in seeds for t in tasks), 4),
                           cap_rate=round(st.mean(1.0 if cell[(a, s, t)]["status"] == "budget" else 0.0 for s in seeds for t in tasks), 4),
                           cpu_s=round(sum(cell[(a, s, t)]["cpu_s"] for s in seeds for t in tasks_all), 1),
