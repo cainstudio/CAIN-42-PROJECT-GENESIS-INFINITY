@@ -33,7 +33,7 @@ G0, G1, G2, SHUFFLED_G2 (P2's values permuted across its keys, seed 20261217: sa
 
 ## 5. Seeds
 
-Final seeds: 20 from drand default chain (`api.drand.sh`, chain hash 8990e7a9…b2ce) **round 6736165** (about 14:00 UTC, 17 Dec 2026), derived by `inf1/seeds.py`: SHA256("inf1" ‖ randomness ‖ uint32_be(i))[:4] mod 90000 + 700000. Matched improver-test seeds: 630001–630010 (curriculum only, never held-out).
+Final seeds: 20 from drand default chain (`api.drand.sh`, chain hash 8990e7a9…b2ce) **round 6736165** (about 14:00 UTC, 17 Dec 2026), derived by `inf1/seeds.py`: SHA256("inf1" ‖ randomness ‖ uint32_be(i))[:4] mod 90000 + 700000, i = 0, 1, 2, …; a duplicate is skipped and i continues until there are 20 distinct seeds. Matched improver-test seeds: 630001–630010 (curriculum only, never held-out).
 
 ## 6. Raw output (input format for both scorers)
 
@@ -51,19 +51,23 @@ Per-seed scores: S_arm(seed) = mean over the 11 primary held-out tasks of `solve
 
 **Improver family (Holm across M1, M2; one-sided α = 0.05)** — "better at producing validated improvements"
 - **M1** held-out invention cost: mean over seeds of the mean over tasks of E_G1 − E_G0 ≤ **−1** (half the operations per verified invention or attempt) and the one-sided 95% upper bound < 0.
-- **M2** improvements produced per compute, on matched curriculum seeds 630001–630010: verified inventions per 100,000 ops of G1 ÷ that of G0 ≥ **1.5**, with the one-sided 95% lower bound of the per-seed log ratio > 0. Verified inventions only: proposals count for nothing.
+- **M2** verified inventions per compute **on the held-out runs**: per seed, (inventions summed over the 11 primary tasks + 0.5) ÷ (ops summed over them) × 100,000, for G1 and G0 (the +0.5 is added to both counts on every seed, so a seed with 0 inventions is defined). Statistic: geometric mean of per-seed ratios G1/G0 = exp(mean per-seed log ratio) ≥ **1.5**. Bootstrap over seeds only (per-seed aggregates), 10,000 resamples, RNG seed 20261217; the one-sided 95% lower bound of the mean log ratio must be > 0. Verified inventions only: proposals count for nothing.
+- *Secondary, labelled in-distribution:* the same M2 statistic on the matched curriculum runs (seeds 630001–630010). These are the functions P1 was learned from, so a gain there can come from replaying learned answers.
 
-**CI method (primary):** two-way bootstrap, resampling seeds and tasks independently, 10,000 resamples, RNG seed 20261217, percentile bounds. Paired t over seeds is reported as secondary.
+**p-values (both scorers compute them the same way):** from the bootstrap distribution of the statistic. I1/I2: p = (#bootstrap means ≤ 0 + 1)/(10,000 + 1). M1: p = (#bootstrap means ≥ 0 + 1)/(10,000 + 1). M2: p = (#bootstrap mean log ratios ≤ 0 + 1)/(10,000 + 1). Thresholds (1/11, −1, 1.5) apply to the point estimate. Holm uses these p.
+
+**CI method (primary for I1, I2, M1):** two-way bootstrap, resampling seeds and tasks independently, 10,000 resamples, RNG seed 20261217, percentile bounds. M1 is also reported on cells solved by both arms only (secondary), so "faster" can be told apart from "reached more". Paired t over seeds is reported as secondary.
 
 **Compute rule:** every held-out arm has the same per-task budget. Total held-out ops G1/G0 must be ≤ 1.5. The learning cost of producing G1 (G0's learning round) is reported, with break-even: the number of held-out tasks after which the savings repay it.
 
 ## 8. Verdicts
 
 - **Intelligence improvement (Gate 1):** I1 passes after Holm.
-- **Improver improvement (Gate 2):** M1 and M2 both pass after Holm.
+- **Improver improvement (Gate 2):** M1 and M2 both pass after Holm. Meaning, and its limit: the learned prior makes **verified invention cheaper on new functions**. It does **not** show that G1 builds a better successor than G0 did; that is the G2 − G1 secondary below.
 - **Dual (Gate 3) for G1:** Gates 1 and 2 both pass. If only one passes, G1 is reported as **single-axis**, not dual.
 - **Second generation (secondary, reported, no gate):** the same metrics for G2 − G1 (I3, M3, M4). A **compounding** label needs G2 − G1 to pass the same thresholds; otherwise it is reported as a plateau or regression.
 - **Secondary:** G1 − RANDOM_ORDER; cap rate (share of (seed, task) cells that ended at the budget) per arm; per family; near v far; CPU s, wall s and peak RSS per arm.
+- **Scorer disagreement:** if scorers A and B disagree on any verdict, no gate is awarded until the cause is found and published; both outputs are published.
 - No result is dropped. Failures are published.
 
 ## 9. Power (from development)
