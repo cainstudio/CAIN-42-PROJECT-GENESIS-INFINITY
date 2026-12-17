@@ -1,0 +1,16 @@
+COORDINATED META-IMPROVER  N=3 K=6 KE=20 B=500 POP=8 GEN=3
+AGI: NOT ESTABLISHED  RSI: EXPERIMENTAL  LEVEL E: NOT ESTABLISHED
+parent (I0) = best(0.00) tweak1(0.50) eval(0.50) replace(0.00) | keep 2, caution 0.00
+HAND (pos ctrl) = rank(0.40) cross(0.40) move(0.40) tweakk(0.40) eval(0.35) drop(0.30) eval(0.80) keep(0.00) recheck(0.50) adapt(0.10) | keep 10, caution 0.80
+seed 0: parent=53.62 coord=51.82 randcoord=56.88 HAND=53.36  (coord-parent=-1.81, HAND-parent=-0.26)
+seed 1: parent=56.32 coord=53.52 randcoord=57.40 HAND=49.55  (coord-parent=-2.80, HAND-parent=-6.76)
+seed 2: parent=50.52 coord=50.57 randcoord=50.52 HAND=49.20  (coord-parent=0.05, HAND-parent=-1.32)
+
+=== PAIRED DELTAS on PROTECTED (common random numbers) ===
+coordinated - parent           n=3 mean=-1.519 ci=[-2.799,+0.048] p_sign=0.500
+random-coordinated - parent    n=3 mean=+1.445 ci=[+0.000,+3.255] p_sign=0.500
+HAND(positive ctrl) - parent   n=3 mean=-2.780 ci=[-6.762,-0.261] p_sign=0.250
+
+META COST: POP=8 x GEN=3 x K=6 x B=500 = 72000 practice trials per successor.
+elapsed_s=0.0
+AGI: NOT ESTABLISHED  RSI: EXPERIMENTAL  LEVEL E: NOT ESTABLISHED
