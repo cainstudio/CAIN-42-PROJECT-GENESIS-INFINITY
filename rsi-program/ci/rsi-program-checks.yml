@@ -1,0 +1,21 @@
+# Copy to .github/workflows/ to enable (the publishing token cannot write workflow files).
+# A green run means: published files match SHA256SUMS.txt, and the ITI-1 scorer self-tests pass on synthetic data.
+# It does NOT mean any RSI hypothesis is supported.
+name: rsi-program integrity checks
+on: [push, pull_request]
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install numpy==2.3.5
+      - name: rsi-program manifest
+        run: cd rsi-program && sha256sum -c SHA256SUMS.txt
+      - name: ITI-1 frozen code manifest
+        run: cd iti1/code && sha256sum -c CODE_SHA256.txt
+      - name: ITI-1 scorer A self-test (synthetic data)
+        run: cd iti1/code && python3 -I tests/test_score_a.py
+      - name: ITI-1 scorer B self-test (synthetic data)
+        run: cd iti1/scorer_B && python3 -I test_score_b.py
