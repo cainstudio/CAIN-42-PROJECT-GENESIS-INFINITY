@@ -1,0 +1,24 @@
+{
+ "e_final_changes_generation": {
+  "7001": false
+ },
+ "engagement": {
+  "7001": {
+   "m_changed": false,
+   "s_edits_accepted": 1
+  }
+ },
+ "meta_ops": {
+  "7001": {
+   "ABL_K1": 269618,
+   "ABL_NO_HISTORY": 269617,
+   "ABL_SHUFFLED_MOD": 0,
+   "B_PRIOR_ONLY": 331163,
+   "C_RANDOM_MOD": 0,
+   "D_SELF_S": 120045,
+   "E_FULL": 328164,
+   "ONE_SHOT_POOLED": 344297,
+   "SWAP_M": 165471
+  }
+ }
+}

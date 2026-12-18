@@ -1,0 +1,9 @@
+{"arm": "E_FULL", "lineage": 9104, "meta_ops": 4218297, "cpu_s": 147.1, "t": 163}
+{"arm": "D_SELF_S", "lineage": 9104, "meta_ops": 1373988, "cpu_s": 47.8, "t": 216}
+{"arm": "ABL_NO_HISTORY", "lineage": 9104, "meta_ops": 4761687, "cpu_s": 170.0, "t": 404}
+{"arm": "ABL_K1", "lineage": 9104, "meta_ops": 4903878, "cpu_s": 168.6, "t": 593}
+{"arm": "C_RANDOM_MOD", "lineage": 9104, "meta_ops": 0, "cpu_s": 0.0, "t": 593}
+{"arm": "ABL_SHUFFLED_MOD", "lineage": 9104, "meta_ops": 0, "cpu_s": 0.0, "t": 593}
+{"arm": "B_PRIOR_ONLY", "lineage": 9104, "meta_ops": 4234276, "cpu_s": 128.5, "t": 734}
+{"arm": "SWAP_M", "lineage": 9104, "meta_ops": 1854358, "cpu_s": 60.6, "t": 800}
+BUILD_DONE 9104 800

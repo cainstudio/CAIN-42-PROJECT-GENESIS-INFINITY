@@ -1,0 +1,48 @@
+pilot lineages [9101, 9102, 9103, 9104] tasks 41 E final arm E_FULL_G2
+  ABL_K1_G2              mean solve 0.4390
+  ABL_NO_HISTORY_G2      mean solve 0.4604
+  ABL_SHUFFLED_MOD       mean solve 0.4390
+  A_FROZEN               mean solve 0.4390
+  B_PRIOR_ONLY           mean solve 0.4512
+  C_RANDOM_MOD           mean solve 0.4390
+  D_SELF_S_G1            mean solve 0.4695
+  D_SELF_S_G2            mean solve 0.4695
+  E_FULL_G0              mean solve 0.4390
+  E_FULL_G1              mean solve 0.4390
+  E_FULL_G2              mean solve 0.4390
+  F_HAND                 mean solve 0.3537
+  G_EXTRA_SEARCH         mean solve 0.5000
+  SWAP_M0                mean solve 0.4543
+  SWAP_M_E_G1            mean solve 0.4543
+  SWAP_M_E_final         mean solve 0.4543
+observed E_final - A on dev: +0.0000; sd lineage 0.0000, sd task 0.0000, sd resid 0.0000
+simulation uses (floored) sd lineage 0.0200, sd task 0.0500, sd resid 0.0500
+
+ L  effect  power(pass)  P(LB>0)  coverage(LB<=true)
+ 5   0.00       0.005    0.035     0.965
+ 5   0.04       0.517    0.885     0.943
+ 5   0.08       0.998    1.000     0.958
+ 5   0.12       1.000    1.000     0.953
+ 8   0.00       0.000    0.052     0.948
+ 8   0.04       0.490    0.932     0.953
+ 8   0.08       1.000    1.000     0.948
+ 8   0.12       1.000    1.000     0.963
+10   0.00       0.000    0.033     0.968
+10   0.04       0.510    0.935     0.963
+10   0.08       1.000    1.000     0.935
+10   0.12       1.000    1.000     0.950
+
+H4 (all four transitions pass), per-transition true effect
+ L  eff/gen  P(one transition)  P(all four)
+ 5  0.0400             0.860       0.565
+ 5  0.0625             0.995       0.985
+ 5  0.0800             1.000       1.000
+ 8  0.0400             0.935       0.755
+ 8  0.0625             0.995       0.985
+ 8  0.0800             1.000       1.000
+10  0.0400             0.960       0.825
+10  0.0625             1.000       1.000
+10  0.0800             1.000       1.000
+15  0.0400             0.970       0.865
+15  0.0625             1.000       1.000
+15  0.0800             1.000       1.000

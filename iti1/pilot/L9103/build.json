@@ -1,0 +1,896 @@
+{
+ "arms": {
+  "ABL_K1": {
+   "cpu_s": 116.1,
+   "gens": [
+    {
+     "M": {
+      "greedy_chain": true,
+      "hist_temp": 1.0,
+      "invent_ops": 0,
+      "k_max": 1,
+      "macro_rate": 0.0,
+      "macros": [],
+      "margin": 0.02,
+      "n_props": 8,
+      "proposer": "uniform"
+     },
+     "S": {
+      "emits": [
+       "last",
+       "max_vec",
+       "min_vec",
+       "sum_vec"
+      ],
+      "inits": [
+       "const_0",
+       "first_x"
+      ],
+      "learn": {
+       "decay": 1.0,
+       "fail_penalty": 0.0,
+       "phase_credit": false,
+       "rule": "count"
+      },
+      "order": "prior",
+      "phases": [
+       "head",
+       "diff"
+      ],
+      "prune": {
+       "drop_const": false,
+       "drop_identity": false
+      },
+      "shares": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "M": {
+      "greedy_chain": true,
+      "hist_temp": 1.0,
+      "invent_ops": 0,
+      "k_max": 1,
+      "macro_rate": 0.0,
+      "macros": [],
+      "margin": 0.02,
+      "n_props": 8,
+      "proposer": "uniform"
+     },
+     "S": {
+      "emits": [
+       "last",
+       "max_vec",
+       "min_vec",
+       "sum_vec"
+      ],
+      "inits": [
+       "const_0",
+       "first_x"
+      ],
+      "learn": {
+       "decay": 1.0,
+       "fail_penalty": 0.0,
+       "phase_credit": false,
+       "rule": "count"
+      },
+      "order": "prior",
+      "phases": [
+       "head",
+       "diff"
+      ],
+      "prune": {
+       "drop_const": false,
+       "drop_identity": false
+      },
+      "shares": [
+       1.0,
+       1.0
+      ]
+     },
+     "accepted": [],
+     "ops_cum": 1661008
+    },
+    {
+     "M": {
+      "greedy_chain": true,
+      "hist_temp": 1.0,
+      "invent_ops": 0,
+      "k_max": 1,
+      "macro_rate": 0.0,
+      "macros": [],
+      "margin": 0.02,
+      "n_props": 8,
+      "proposer": "uniform"
+     },
+     "S": {
+      "emits": [
+       "last",
+       "max_vec",
+       "min_vec",
+       "sum_vec"
+      ],
+      "inits": [
+       "const_0",
+       "first_x"
+      ],
+      "learn": {
+       "decay": 1.0,
+       "fail_penalty": 0.0,
+       "phase_credit": false,
+       "rule": "count"
+      },
+      "order": "prior",
+      "phases": [
+       "head",
+       "diff"
+      ],
+      "prune": {
+       "drop_const": false,
+       "drop_identity": false
+      },
+      "shares": [
+       1.0,
+       1.0
+      ]
+     },
+     "accepted": [],
+     "ops_cum": 3478703
+    }
+   ],
+   "meta_ops": 3478703
+  },
+  "ABL_NO_HISTORY": {
+   "cpu_s": 126.4,
+   "gens": [
+    {
+     "M": {
+      "greedy_chain": true,
+      "hist_temp": 1.0,
+      "invent_ops": 0,
+      "k_max": 1,
+      "macro_rate": 0.0,
+      "macros": [],
+      "margin": 0.02,
+      "n_props": 8,
+      "proposer": "uniform"
+     },
+     "S": {
+      "emits": [
+       "last",
+       "max_vec",
+       "min_vec",
+       "sum_vec"
+      ],
+      "inits": [
+       "const_0",
+       "first_x"
+      ],
+      "learn": {
+       "decay": 1.0,
+       "fail_penalty": 0.0,
+       "phase_credit": false,
+       "rule": "count"
+      },
+      "order": "prior",
+      "phases": [
+       "head",
+       "diff"
+      ],
+      "prune": {
+       "drop_const": false,
+       "drop_identity": false
+      },
+      "shares": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "M": {
+      "greedy_chain": true,
+      "hist_temp": 1.0,
+      "invent_ops": 0,
+      "k_max": 1,
+      "macro_rate": 0.0,
+      "macros": [],
+      "margin": 0.02,
+      "n_props": 8,
+      "proposer": "uniform"
+     },
+     "S": {
+      "emits": [
+       "last",
+       "max_vec",
+       "min_vec",
+       "sum_vec"
+      ],
+      "inits": [
+       "first_x"
+      ],
+      "learn": {
+       "decay": 1.0,
+       "fail_penalty": 0.0,
+       "phase_credit": false,
+       "rule": "count"
+      },
+      "order": "prior",
+      "phases": [
+       "head",
+       "diff"
+      ],
+      "prune": {
+       "drop_const": false,
+       "drop_identity": false
+      },
+      "shares": [
+       1.0,
+       1.0
+      ]
+     },
+     "accepted": [
+      [
+       [
+        "toggle_init",
+        "const_0"
+       ]
+      ]
+     ],
+     "ops_cum": 1701709
+    },
+    {
+     "M": {
+      "greedy_chain": true,
+      "hist_temp": 1.0,
+      "invent_ops": 0,
+      "k_max": 1,
+      "macro_rate": 0.0,
+      "macros": [],
+      "margin": 0.02,
+      "n_props": 8,
+      "proposer": "uniform"
+     },
+     "S": {
+      "emits": [
+       "last",
+       "max_vec",
+       "min_vec",
+       "sum_vec"
+      ],
+      "inits": [
+       "first_x"
+      ],
+      "learn": {
+       "decay": 1.0,
+       "fail_penalty": 0.0,
+       "phase_credit": false,
+       "rule": "count"
+      },
+      "order": "prior",
+      "phases": [
+       "head",
+       "diff"
+      ],
+      "prune": {
+       "drop_const": false,
+       "drop_identity": false
+      },
+      "shares": [
+       1.0,
+       1.0
+      ]
+     },
+     "accepted": [],
+     "ops_cum": 3471071
+    }
+   ],
+   "meta_ops": 3471071
+  },
+  "ABL_SHUFFLED_MOD": {
+   "S": {
+    "emits": [
+     "last",
+     "max_vec",
+     "min_vec",
+     "sum_vec"
+    ],
+    "inits": [
+     "const_0",
+     "first_x"
+    ],
+    "learn": {
+     "decay": 1.0,
+     "fail_penalty": 0.0,
+     "phase_credit": false,
+     "rule": "count"
+    },
+    "order": "prior",
+    "phases": [
+     "head",
+     "diff"
+    ],
+    "prune": {
+     "drop_const": false,
+     "drop_identity": false
+    },
+    "shares": [
+     1.0,
+     1.0
+    ]
+   },
+   "cpu_s": 0.0,
+   "meta_ops": 0
+  },
+  "B_PRIOR_ONLY": {
+   "S": {
+    "emits": [
+     "last",
+     "max_vec",
+     "min_vec",
+     "sum_vec"
+    ],
+    "inits": [
+     "const_0",
+     "first_x"
+    ],
+    "learn": {
+     "decay": 1.0,
+     "fail_penalty": 0.0,
+     "phase_credit": false,
+     "rule": "count"
+    },
+    "order": "prior",
+    "phases": [
+     "head",
+     "diff"
+    ],
+    "prune": {
+     "drop_const": false,
+     "drop_identity": false
+    },
+    "shares": [
+     1.0,
+     1.0
+    ]
+   },
+   "cpu_s": 133.6,
+   "meta_ops": 4150375,
+   "prior": {
+    "depth2": 114.0,
+    "head:add:const_0:last": 21.0,
+    "head:count_changes:const_0:last": 19.0,
+    "head:max:const_0:last": 8.0,
+    "head:max:first_x:last": 5.0,
+    "scan:add:const_0": 8.0,
+    "scan:add_p:const_0": 10.0,
+    "scan:cusum_p:const_0": 54.0,
+    "scan:debounce_gt_p:const_0": 18.0,
+    "scan:ewma_100:const_0": 14.0,
+    "scan:horner_997:const_0": 8.0,
+    "scan:hysteresis:const_0": 34.0,
+    "scan:max:first_x": 48.0,
+    "scan:peak_decay:const_0": 4.0,
+    "scan:sq_diff_sum:const_0": 18.0,
+    "scan:xor:const_0": 12.0
+   }
+  },
+  "C_RANDOM_MOD": {
+   "S": {
+    "emits": [
+     "last",
+     "max_vec",
+     "min_vec",
+     "sum_vec"
+    ],
+    "inits": [
+     "const_0",
+     "first_x"
+    ],
+    "learn": {
+     "decay": 1.0,
+     "fail_penalty": 0.0,
+     "phase_credit": false,
+     "rule": "count"
+    },
+    "order": "prior",
+    "phases": [
+     "head",
+     "diff"
+    ],
+    "prune": {
+     "drop_const": false,
+     "drop_identity": false
+    },
+    "shares": [
+     1.0,
+     1.0
+    ]
+   },
+   "cpu_s": 0.0,
+   "meta_ops": 0,
+   "n_edits": 0
+  },
+  "D_SELF_S": {
+   "cpu_s": 54.4,
+   "gens": [
+    {
+     "M": {
+      "greedy_chain": true,
+      "hist_temp": 1.0,
+      "invent_ops": 0,
+      "k_max": 1,
+      "macro_rate": 0.0,
+      "macros": [],
+      "margin": 0.02,
+      "n_props": 8,
+      "proposer": "uniform"
+     },
+     "S": {
+      "emits": [
+       "last",
+       "max_vec",
+       "min_vec",
+       "sum_vec"
+      ],
+      "inits": [
+       "const_0",
+       "first_x"
+      ],
+      "learn": {
+       "decay": 1.0,
+       "fail_penalty": 0.0,
+       "phase_credit": false,
+       "rule": "count"
+      },
+      "order": "prior",
+      "phases": [
+       "head",
+       "diff"
+      ],
+      "prune": {
+       "drop_const": false,
+       "drop_identity": false
+      },
+      "shares": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "M": {
+      "greedy_chain": true,
+      "hist_temp": 1.0,
+      "invent_ops": 0,
+      "k_max": 1,
+      "macro_rate": 0.0,
+      "macros": [],
+      "margin": 0.02,
+      "n_props": 8,
+      "proposer": "uniform"
+     },
+     "S": {
+      "emits": [
+       "last",
+       "max_vec",
+       "min_vec",
+       "sum_vec"
+      ],
+      "inits": [
+       "const_0",
+       "first_x"
+      ],
+      "learn": {
+       "decay": 1.0,
+       "fail_penalty": 0.0,
+       "phase_credit": false,
+       "rule": "count"
+      },
+      "order": "prior",
+      "phases": [
+       "head",
+       "diff"
+      ],
+      "prune": {
+       "drop_const": false,
+       "drop_identity": false
+      },
+      "shares": [
+       1.0,
+       1.0
+      ]
+     },
+     "accepted": [],
+     "ops_cum": 771870
+    },
+    {
+     "M": {
+      "greedy_chain": true,
+      "hist_temp": 1.0,
+      "invent_ops": 0,
+      "k_max": 1,
+      "macro_rate": 0.0,
+      "macros": [],
+      "margin": 0.02,
+      "n_props": 8,
+      "proposer": "uniform"
+     },
+     "S": {
+      "emits": [
+       "last",
+       "max_vec",
+       "min_vec",
+       "sum_vec"
+      ],
+      "inits": [
+       "const_0",
+       "first_x"
+      ],
+      "learn": {
+       "decay": 1.0,
+       "fail_penalty": 0.0,
+       "phase_credit": false,
+       "rule": "count"
+      },
+      "order": "prior",
+      "phases": [
+       "head",
+       "diff"
+      ],
+      "prune": {
+       "drop_const": false,
+       "drop_identity": false
+      },
+      "shares": [
+       1.0,
+       1.0
+      ]
+     },
+     "accepted": [],
+     "ops_cum": 1492223
+    }
+   ],
+   "meta_ops": 1492223
+  },
+  "E_FULL": {
+   "cpu_s": 142.0,
+   "gens": [
+    {
+     "M": {
+      "greedy_chain": true,
+      "hist_temp": 1.0,
+      "invent_ops": 0,
+      "k_max": 1,
+      "macro_rate": 0.0,
+      "macros": [],
+      "margin": 0.02,
+      "n_props": 8,
+      "proposer": "uniform"
+     },
+     "S": {
+      "emits": [
+       "last",
+       "max_vec",
+       "min_vec",
+       "sum_vec"
+      ],
+      "inits": [
+       "const_0",
+       "first_x"
+      ],
+      "learn": {
+       "decay": 1.0,
+       "fail_penalty": 0.0,
+       "phase_credit": false,
+       "rule": "count"
+      },
+      "order": "prior",
+      "phases": [
+       "head",
+       "diff"
+      ],
+      "prune": {
+       "drop_const": false,
+       "drop_identity": false
+      },
+      "shares": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "M": {
+      "greedy_chain": true,
+      "hist_temp": 1.0,
+      "invent_ops": 0,
+      "k_max": 1,
+      "macro_rate": 0.0,
+      "macros": [],
+      "margin": 0.02,
+      "n_props": 8,
+      "proposer": "uniform"
+     },
+     "S": {
+      "emits": [
+       "last",
+       "max_vec",
+       "min_vec",
+       "sum_vec"
+      ],
+      "inits": [
+       "const_0",
+       "first_x"
+      ],
+      "learn": {
+       "decay": 1.0,
+       "fail_penalty": 0.0,
+       "phase_credit": false,
+       "rule": "count"
+      },
+      "order": "prior",
+      "phases": [
+       "head",
+       "diff"
+      ],
+      "prune": {
+       "drop_const": false,
+       "drop_identity": false
+      },
+      "shares": [
+       1.0,
+       1.0
+      ]
+     },
+     "accepted": [],
+     "ops_cum": 2281967
+    },
+    {
+     "M": {
+      "greedy_chain": true,
+      "hist_temp": 1.0,
+      "invent_ops": 0,
+      "k_max": 1,
+      "macro_rate": 0.0,
+      "macros": [],
+      "margin": 0.02,
+      "n_props": 8,
+      "proposer": "uniform"
+     },
+     "S": {
+      "emits": [
+       "last",
+       "max_vec",
+       "min_vec",
+       "sum_vec"
+      ],
+      "inits": [
+       "const_0",
+       "first_x"
+      ],
+      "learn": {
+       "decay": 1.0,
+       "fail_penalty": 0.0,
+       "phase_credit": false,
+       "rule": "count"
+      },
+      "order": "prior",
+      "phases": [
+       "head",
+       "diff"
+      ],
+      "prune": {
+       "drop_const": false,
+       "drop_identity": false
+      },
+      "shares": [
+       1.0,
+       1.0
+      ]
+     },
+     "accepted": [],
+     "ops_cum": 4088104
+    }
+   ],
+   "meta_ops": 4088104
+  },
+  "SWAP_M": {
+   "M0": {
+    "S": {
+     "emits": [
+      "last",
+      "min_vec",
+      "sum_vec"
+     ],
+     "inits": [
+      "const_0",
+      "first_x"
+     ],
+     "learn": {
+      "decay": 1.0,
+      "fail_penalty": 0.0,
+      "phase_credit": false,
+      "rule": "count"
+     },
+     "order": "prior",
+     "phases": [
+      "head",
+      "diff"
+     ],
+     "prune": {
+      "drop_const": false,
+      "drop_identity": false
+     },
+     "shares": [
+      1.0,
+      1.0
+     ]
+    },
+    "accepted": [
+     [
+      [
+       "toggle_emit",
+       "max_vec"
+      ]
+     ]
+    ],
+    "ops": 645803
+   },
+   "M_E_G1": {
+    "S": {
+     "emits": [
+      "last",
+      "min_vec",
+      "sum_vec"
+     ],
+     "inits": [
+      "const_0",
+      "first_x"
+     ],
+     "learn": {
+      "decay": 1.0,
+      "fail_penalty": 0.0,
+      "phase_credit": false,
+      "rule": "count"
+     },
+     "order": "prior",
+     "phases": [
+      "head",
+      "diff"
+     ],
+     "prune": {
+      "drop_const": false,
+      "drop_identity": false
+     },
+     "shares": [
+      1.0,
+      1.0
+     ]
+    },
+    "accepted": [
+     [
+      [
+       "toggle_emit",
+       "max_vec"
+      ]
+     ]
+    ],
+    "ops": 645803
+   },
+   "M_E_final": {
+    "S": {
+     "emits": [
+      "last",
+      "min_vec",
+      "sum_vec"
+     ],
+     "inits": [
+      "const_0",
+      "first_x"
+     ],
+     "learn": {
+      "decay": 1.0,
+      "fail_penalty": 0.0,
+      "phase_credit": false,
+      "rule": "count"
+     },
+     "order": "prior",
+     "phases": [
+      "head",
+      "diff"
+     ],
+     "prune": {
+      "drop_const": false,
+      "drop_identity": false
+     },
+     "shares": [
+      1.0,
+      1.0
+     ]
+    },
+    "accepted": [
+     [
+      [
+       "toggle_emit",
+       "max_vec"
+      ]
+     ]
+    ],
+    "ops": 645803
+   },
+   "cpu_s": 67.5,
+   "meta_ops": 1937409
+  }
+ },
+ "cfg": {
+  "B_DEV": 20000,
+  "B_EVAL": 30000,
+  "GENS": 2,
+  "META_CANDS": 2,
+  "META_ROUND_CAP": 300000,
+  "N_INST": 8,
+  "N_JUDGE": 8,
+  "ROUND_CAP": 600000
+ },
+ "dev_tasks": [
+  "alg_alt_sum",
+  "alg_clipped_rec_sum",
+  "alg_horner_poly",
+  "alg_mod_prod",
+  "alg_poly_drawdown",
+  "alg_prefix_poly",
+  "alg_prefix_shifted_max",
+  "alg_sum_all",
+  "alg_sum_sq_diff",
+  "alg_weighted_sum",
+  "dyn_adaptive_cusum",
+  "dyn_cusum_pos",
+  "dyn_debounce_k",
+  "dyn_ewma_residual_abs",
+  "dyn_ewma_track",
+  "dyn_hysteresis_latch",
+  "dyn_max_cusum_shock",
+  "dyn_peak_decay",
+  "dyn_regime_switch_count",
+  "dyn_shock_persistence_max",
+  "nb_arith_clipped",
+  "nb_arith_poly_dd",
+  "nb_dev_regime",
+  "nb_dev_window_kth",
+  "nb_dev_window_span",
+  "nb_seg_changes",
+  "nb_seg_regime",
+  "nb_state_dd_duration",
+  "nb_state_span",
+  "nb_window_kmax",
+  "nb_window_kth",
+  "nb_window_span",
+  "seq_count_cross_k",
+  "seq_kadane_max",
+  "seq_longest_above_half_rmax",
+  "seq_longest_nondec",
+  "seq_max_drawdown",
+  "seq_prefix_range_span",
+  "seq_prefix_sum",
+  "seq_running_max",
+  "seq_scan_xor",
+  "seq_window_k_max_sum",
+  "inf_h01_winsum_range",
+  "inf_h02_max_abs_step",
+  "inf_h03_new_highs",
+  "inf_h04_longest_pos_run",
+  "inf_h05_lastmax_minus_firstmax",
+  "inf_h06_sum_window_spans",
+  "inf_h07_pos_windows",
+  "inf_h08_max_rise",
+  "inf_h09_turning_points",
+  "inf_h11_latch_time",
+  "inf_h12_latch_longest"
+ ],
+ "lineage": 9103,
+ "peak_rss_kb": 31952,
+ "wall_s": 707
+}
